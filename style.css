@@ -70,3 +70,10 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:375px){:root{--unit:13px}nav button{font-size:12px}.hero .caption{font-size:13px}.topline .eyebrow{display:none}}
 @media(max-height:480px) and (orientation:landscape){.viewer{display:block;position:relative}.stage{height:100%}.topline,.bottomline{position:absolute;left:0;right:0;z-index:1;padding:3px 10px;background:linear-gradient(#0009,transparent)}.bottomline{bottom:0;background:linear-gradient(transparent,#0009)}.topline button,.bottomline button{width:35px;height:35px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.filters{display:flex;align-items:center;gap:12px;padding:20px var(--unit) 0}
+.filters select{min-width:0;padding:9px 12px;border:1px solid #ffffff24;border-radius:5px;background:#191a18;font:inherit;font-size:14px;color:var(--paper);cursor:pointer}
+.filters select:hover{border-color:var(--accent)}
+#result{margin-left:auto;color:var(--dim);font-size:13px;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media(max-width:720px){.filters{display:grid;grid-template-columns:2fr 3fr;gap:8px;padding-top:14px}.filters select{padding:9px 5px;font-size:13px;max-width:100%}#result{display:none}}
+@media(max-width:375px){.filters{grid-template-columns: 39% 1fr}.filters select{font-size:12px}}

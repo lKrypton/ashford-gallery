@@ -18,14 +18,32 @@ byId('hnext').onclick=()=>feature(1);
 byId('expand').onclick=document.querySelector('.cover').onclick=e=>show(featured[heroIndex],e.currentTarget);
 feature(0);
 function group(code){return collection.filter(v=>code==='all'||v[2].startsWith(code))}
-function paint(code,move){
- filtered=group(code);
+const floorSelect=byId('floor'),roomSelect=byId('room');
+let building='all';
+function options(select,label,items){
+ select.replaceChildren(new Option(label,''),...items.map(([text,value])=>new Option(text,value)));
+}
+function paint(code,move,keep=''){
+ building=code;
+ const available=group(code);
+ if(!keep){
+  const floors=[...new Set(available.map(v=>v[2]))].sort();
+  options(floorSelect,'All floors',floors.map(v=>[v+' · '+({'0':'Ground','1':'Level 1','2':'Level 2',R:'Roof'})[v[1]],v]));
+ }
+ const onFloor=available.filter(v=>!floorSelect.value||floorSelect.value===v[2]);
+ if(keep!=='room'){
+  const groups=new Map(onFloor.map(v=>[v[3],v[2]]));
+  options(roomSelect,'All spaces',[...groups.keys()].sort().map(n=>[n+' · '+groups.get(n),n]));
+ }
+ filtered=onFloor.filter(v=>!roomSelect.value||roomSelect.value===v[3]);
+ if(code!=='all'||floorSelect.value)filtered.sort((a,b)=>a[2].localeCompare(b[2])||collection.findIndex(x=>x[3]===a[3])-collection.findIndex(x=>x[3]===b[3]));
+ byId('result').textContent=filtered.length+(filtered.length===1?' view':' views');
  for(const b of document.querySelectorAll('[data-filter]'))b.setAttribute('aria-pressed',b.dataset.filter===code);
  const cards=filtered.map(record=>{
   const [slug,title,level]=record,button=document.createElement('button');
   button.className='card';button.id='card-'+slug;
   button.innerHTML='<span class="frame"><img width="1280" height="720" loading="lazy" alt=""><span class="zoom"><svg aria-hidden="true"><use href="#open"/></svg></span></span><span class="meta"><span class="tag"></span><span class="room"></span></span>';
-  const img=button.querySelector('img');img.removeAttribute('height');img.src=url(record);
+  const img=button.querySelector('img');img.removeAttribute('height');img.decoding='async';img.src='thumbs/'+slug+'.webp';
   button.querySelector('.tag').textContent=level;button.querySelector('.room').textContent=title;
   button.onclick=()=>show(record,button);return button;
  });
@@ -37,12 +55,15 @@ for(const b of document.querySelectorAll('[data-filter]')){
  b.onclick=()=>paint(b.dataset.filter,true);
 }
 byId('density').onclick=e=>e.currentTarget.setAttribute('aria-pressed',grid.classList.toggle('compact'));
+floorSelect.onchange=()=>paint(building,true,'floor');
+roomSelect.onchange=()=>paint(building,true,'room');
 paint('all',false);
 let set=collection;
 function slide(i){
  focusIndex=wrap(i,set.length);
  const record=set[focusIndex];
- byId('photo').src=url(record);byId('photo').alt=record[1];
+ byId('photo').src=url(record);
+ for(const k of ['next','prev'])byId(k).hidden=set.length===1;byId('photo').alt=record[1];
  byId('photoName').textContent=record[1];byId('level').textContent=record[2];
  byId('number').textContent=num(focusIndex+1)+' / '+num(set.length);
  byId('copied').textContent='';

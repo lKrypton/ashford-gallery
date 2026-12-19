@@ -11,10 +11,10 @@
 <meta property="og:image" content="https://lkrypton.github.io/ashford-gallery/images/executive-office.webp">
 <title>Ashford Federal Complex — SIA</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <link rel="preload" as="image" href="images/executive-office.webp">
-<script defer src="collection.js"></script>
-<script defer src="gallery.js"></script>
+<script defer src="collection.js?v=2"></script>
+<script defer src="gallery.js?v=2"></script>
 </head>
 <body>
 <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -27,7 +27,7 @@
 <main>
 <section class="hero" aria-label="Featured views">
 <button class="cover" aria-label="Expand featured view"><img id="heroImage" src="images/executive-office.webp" alt="Executive Office" fetchpriority="high"></button>
-<header><a class="brand" href="./" aria-label="Ashford home"><img src="mark.svg" alt=""><span>SIA</span></a><span class="place">LOS SANTOS</span><span class="kind">Architectural renders</span></header>
+<header><a class="brand" href="./" aria-label="Ashford home"><img src="mark.svg" alt=""><span>SIA</span></a><span class="place">LOS SANTOS</span><span class="kind">Blender previews</span></header>
 <div class="heroText"><div class="heading"><span class="eyebrow">SIA Headquarters</span><h1>Ashford Federal Complex</h1>
 <div class="caption" aria-live="polite"><span id="hlevel">A2</span><span id="hname">Executive Office</span></div></div>
 <div class="controls"><span id="hcount"></span>
@@ -42,6 +42,11 @@
 <button data-filter="C">Building C <small></small></button>
 <button id="density" aria-label="Compact gallery" aria-pressed="false"><svg><use href="#grid"/></svg></button>
 </nav>
+<div class="filters">
+<select id="floor" aria-label="Choose floor"></select>
+<select id="room" aria-label="Choose room"></select>
+<span id="result" aria-live="polite"></span>
+</div>
 <section class="photos" id="photos" aria-label="Project gallery"></section>
 <noscript>Enable JavaScript to view the full gallery.</noscript>
 <footer><span>Ashford Federal Complex</span><span>Blender renders · In-game lighting may vary</span></footer>
