@@ -2,59 +2,36 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ashford Federal Complex — SIA Interior Review</title>
-<meta name="description" content="Explore selected interior renders and follow the room-by-room progress of the Ashford Federal Complex in Los Santos.">
-<meta property="og:title" content="Ashford Federal Complex · SIA">
-<meta property="og:description" content="A look inside the complex. Selected architectural renders and a floor-by-floor progress report.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ashford · SIA</title>
+<meta name="theme-color" content="#0b0c0d">
 <meta property="og:type" content="website">
+<meta property="og:title" content="Ashford · SIA">
 <meta property="og:url" content="https://lkrypton.github.io/ashford-gallery/">
-<meta property="og:image" content="https://lkrypton.github.io/ashford-gallery/views/atrium.webp">
-<meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080">
-<meta name="theme-color" content="#191a1b">
+<meta property="og:image" content="https://lkrypton.github.io/ashford-gallery/frames/aisle.webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
 <link rel="icon" href="mark.svg">
-<link rel="preload" href="views/atrium.webp" as="image">
-<link rel="stylesheet" href="review.css">
-<script src="review.js" defer></script>
+<link rel="stylesheet" href="photos.css">
+<script src="photos.js" defer></script>
 </head>
-<body id="top">
-<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
-<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
-<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
-<symbol id="zoom" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
-<symbol id="print" viewBox="0 0 24 24"><path d="M6 8V3h12v5m-12 9H3V8h18v9h-3M6 13h12v8H6zM17 10.5h1"/></symbol>
-<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
-<symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
-<symbol id="link" viewBox="0 0 24 24"><path d="M10 7 12 5a5 5 0 0 1 7 7l-2 2m-3 3-2 2a5 5 0 0 1-7-7l2-2m1 6 8-8"/></symbol>
-</svg>
-<header><div class="bar">
-<a class="brand" href="#top" aria-label="SIA Complex"><b>SIA</b> Complex</a>
-<nav><a href="#gallery" data-t="gallery"></a><a href="#progress" data-t="progress"></a></nav>
-<div class="languages"><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
-<button id="printBtn"><svg><use href="#print"/></svg><span data-t="print"></span></button></div></header>
+<body>
 <main>
-<section id="cover" aria-label="Ashford Federal Complex">
-<button class="coverpic" id="enlarge"><img id="mainPhoto" alt="" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
-<div class="cover-inner"><div class="cover-info">
-<div class="eyebrow" data-t="location"></div>
-<h1>Ashford Federal Complex</h1>
-<div id="caption" aria-live="polite"></div></div>
-<div class="slider"><span class="number"></span><button class="circle" data-step="-1"><svg><use href="#prev"/></svg></button><button class="circle" data-step="1"><svg><use href="#next"/></svg></button></div>
-</div><div id="line"></div></section>
-<div class="wrap">
-<aside><div class="rail"><div class="eyebrow" data-t="contents"></div><div id="links"></div></div></aside>
-<div class="body">
-<section id="gallery"><div class="section-head"><h2 data-t="galleryTitle"></h2><span class="meta" id="count"></span></div>
-<p class="intro" data-t="galleryIntro"></p>
-<div id="photos"></div></section>
-<section id="progress"><div class="section-head"><h2 data-t="progressTitle"></h2><span class="meta" data-t="scope"></span></div>
-<p class="intro" data-t="progressIntro"></p>
-<div id="total"></div><div id="filters"></div><div id="buildings"></div></section>
-<section id="delivery"><h2 data-t="delivery"></h2><div id="checks"></div></section>
-</div></div></main>
-<footer><strong>SIA / Ashford</strong><span data-t="disclaimer"></span><a href="#top" data-t="back"></a></footer>
-<dialog id="viewer"><div class="lightbox">
-<div class="viewerbar"><span class="number"></span><button id="share"><svg><use href="#link"/></svg><span data-t="share"></span></button><button class="circle" id="dismiss"><svg><use href="#close"/></svg></button></div>
-<div id="frame"><button class="circle" data-step="-1"><svg><use href="#prev"/></svg></button><img id="full" alt=""><button class="circle" data-step="1"><svg><use href="#next"/></svg></button></div>
-<div id="description" aria-live="polite"></div></div></dialog>
-</body></html>
+<a href="frames/aisle.webp" id="aisle"><img src="frames/aisle.webp" alt="Staff quarters" width="1920" height="1080" fetchpriority="high"></a>
+<a href="frames/linen.webp" id="linen"><img src="frames/linen.webp" alt="Bedside lamps and privacy screens" width="1920" height="1080"></a>
+<a href="frames/mirror.webp" id="mirror"><img src="frames/mirror.webp" alt="Washroom" width="1920" height="1080"></a>
+<a href="frames/dining.webp" id="dining"><img src="frames/dining.webp" alt="Staff dining room" width="1920" height="1080"></a>
+<a href="frames/training.webp" id="training"><img src="frames/training.webp" alt="Training room" width="1920" height="1080"></a>
+<a href="frames/infirmary.webp" id="infirmary"><img src="frames/infirmary.webp" alt="Recovery ward" width="1920" height="1080"></a>
+<a href="frames/surgery.webp" id="surgery"><img src="frames/surgery.webp" alt="Operating theatre" width="1920" height="1080"></a>
+<a href="frames/research.webp" id="research"><img src="frames/research.webp" alt="Laboratory" width="1920" height="1080"></a>
+</main>
+<dialog aria-label="Ashford">
+  <img class="full" alt="">
+  <button id="exit" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+  <button id="back" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+  <button id="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  <div id="strip"></div>
+</dialog>
+</body>
+</html>
