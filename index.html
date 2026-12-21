@@ -1,62 +1,60 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#111210">
-<meta name="description" content="A visual tour of the Ashford Federal Complex in Los Santos. Selected architectural renders of the SIA headquarters.">
-<meta property="og:title" content="Ashford Federal Complex">
-<meta property="og:description" content="SIA Headquarters · Los Santos. Explore the three buildings in selected architectural renders.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashford Federal Complex — SIA Interior Review</title>
+<meta name="description" content="Explore selected interior renders and follow the room-by-room progress of the Ashford Federal Complex in Los Santos.">
+<meta property="og:title" content="Ashford Federal Complex · SIA">
+<meta property="og:description" content="A look inside the complex. Selected architectural renders and a floor-by-floor progress report.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://lkrypton.github.io/ashford-gallery/images/executive-office.webp">
-<title>Ashford Federal Complex — SIA</title>
-<link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2">
-<link rel="preload" as="image" href="images/executive-office.webp">
-<script defer src="collection.js?v=2"></script>
-<script defer src="gallery.js?v=2"></script>
+<meta property="og:url" content="https://lkrypton.github.io/ashford-gallery/">
+<meta property="og:image" content="https://lkrypton.github.io/ashford-gallery/views/atrium.webp">
+<meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080">
+<meta name="theme-color" content="#191a1b">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="views/atrium.webp" as="image">
+<link rel="stylesheet" href="review.css">
+<script src="review.js" defer></script>
 </head>
-<body>
-<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
-<symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
-<symbol id="open" viewBox="0 0 24 24"><path d="M3 10V4h6m6 0h6v6m0 4v6h-6m-6 0H3v-6"/></symbol>
-<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
-<symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
-<symbol id="copy" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l4-4a4.52 4.52 0 0 0-6.4-6.4l-2.2 2.2M14 10a4.5 4.5 0 0 0-6.4 0l-4 4a4.52 4.52 0 0 0 6.4 6.4l2.2-2.2"/></symbol>
-</defs></svg>
+<body id="top">
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 8V3h12v5m-12 9H3V8h18v9h-3M6 13h12v8H6zM17 10.5h1"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 7 12 5a5 5 0 0 1 7 7l-2 2m-3 3-2 2a5 5 0 0 1-7-7l2-2m1 6 8-8"/></symbol>
+</svg>
+<header><div class="bar">
+<a class="brand" href="#top" aria-label="SIA Complex"><b>SIA</b> Complex</a>
+<nav><a href="#gallery" data-t="gallery"></a><a href="#progress" data-t="progress"></a></nav>
+<div class="languages"><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+<button id="printBtn"><svg><use href="#print"/></svg><span data-t="print"></span></button></div></header>
 <main>
-<section class="hero" aria-label="Featured views">
-<button class="cover" aria-label="Expand featured view"><img id="heroImage" src="images/executive-office.webp" alt="Executive Office" fetchpriority="high"></button>
-<header><a class="brand" href="./" aria-label="Ashford home"><img src="mark.svg" alt=""><span>SIA</span></a><span class="place">LOS SANTOS</span><span class="kind">Blender previews</span></header>
-<div class="heroText"><div class="heading"><span class="eyebrow">SIA Headquarters</span><h1>Ashford Federal Complex</h1>
-<div class="caption" aria-live="polite"><span id="hlevel">A2</span><span id="hname">Executive Office</span></div></div>
-<div class="controls"><span id="hcount"></span>
-<button aria-label="Previous featured view" class="prev" id="hprev"><svg><use href="#arr"/></svg></button>
-<button aria-label="Next featured view" id="hnext"><svg><use href="#arr"/></svg></button>
-<button aria-label="Open full image" id="expand"><svg><use href="#open"/></svg></button></div></div>
-</section>
-<nav aria-label="Filter by building">
-<button data-filter="all" aria-pressed="true">All views <small></small></button>
-<button data-filter="A">Building A <small></small></button>
-<button data-filter="B">Building B <small></small></button>
-<button data-filter="C">Building C <small></small></button>
-<button id="density" aria-label="Compact gallery" aria-pressed="false"><svg><use href="#grid"/></svg></button>
-</nav>
-<div class="filters">
-<select id="floor" aria-label="Choose floor"></select>
-<select id="room" aria-label="Choose room"></select>
-<span id="result" aria-live="polite"></span>
-</div>
-<section class="photos" id="photos" aria-label="Project gallery"></section>
-<noscript>Enable JavaScript to view the full gallery.</noscript>
-<footer><span>Ashford Federal Complex</span><span>Blender renders · In-game lighting may vary</span></footer>
-</main>
-<dialog aria-labelledby="photoName">
-<div class="viewer">
-<div class="topline"><span id="number"></span><span class="eyebrow">Ashford</span>
-<button id="share" aria-label="Copy link to this view"><svg><use href="#copy"/></svg></button><button id="full" aria-label="Toggle fullscreen"><svg><use href="#open"/></svg></button><button id="quit" aria-label="Close image"><svg><use href="#close"/></svg></button></div>
-<div class="stage"><img id="photo" alt=""><span id="copied" role="status"></span></div>
-<div class="bottomline"><div class="caption" aria-live="polite"><span id="level"></span><span id="photoName"></span></div><button id="prev" class="prev" aria-label="Previous image"><svg><use href="#arr"/></svg></button><button id="next" aria-label="Next image"><svg><use href="#arr"/></svg></button></div>
-</div>
-</dialog>
+<section id="cover" aria-label="Ashford Federal Complex">
+<button class="coverpic" id="enlarge"><img id="mainPhoto" alt="" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
+<div class="cover-inner"><div class="cover-info">
+<div class="eyebrow" data-t="location"></div>
+<h1>Ashford Federal Complex</h1>
+<div id="caption" aria-live="polite"></div></div>
+<div class="slider"><span class="number"></span><button class="circle" data-step="-1"><svg><use href="#prev"/></svg></button><button class="circle" data-step="1"><svg><use href="#next"/></svg></button></div>
+</div><div id="line"></div></section>
+<div class="wrap">
+<aside><div class="rail"><div class="eyebrow" data-t="contents"></div><div id="links"></div></div></aside>
+<div class="body">
+<section id="gallery"><div class="section-head"><h2 data-t="galleryTitle"></h2><span class="meta" id="count"></span></div>
+<p class="intro" data-t="galleryIntro"></p>
+<div id="photos"></div></section>
+<section id="progress"><div class="section-head"><h2 data-t="progressTitle"></h2><span class="meta" data-t="scope"></span></div>
+<p class="intro" data-t="progressIntro"></p>
+<div id="total"></div><div id="filters"></div><div id="buildings"></div></section>
+<section id="delivery"><h2 data-t="delivery"></h2><div id="checks"></div></section>
+</div></div></main>
+<footer><strong>SIA / Ashford</strong><span data-t="disclaimer"></span><a href="#top" data-t="back"></a></footer>
+<dialog id="viewer"><div class="lightbox">
+<div class="viewerbar"><span class="number"></span><button id="share"><svg><use href="#link"/></svg><span data-t="share"></span></button><button class="circle" id="dismiss"><svg><use href="#close"/></svg></button></div>
+<div id="frame"><button class="circle" data-step="-1"><svg><use href="#prev"/></svg></button><img id="full" alt=""><button class="circle" data-step="1"><svg><use href="#next"/></svg></button></div>
+<div id="description" aria-live="polite"></div></div></dialog>
 </body></html>

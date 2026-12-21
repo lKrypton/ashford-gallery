@@ -1,7 +1,7 @@
 # Ashford Federal Complex
 
-[**View the gallery ↗**](https://lkrypton.github.io/ashford-gallery/)
+[Open the SIA interior review](https://lkrypton.github.io/ashford-gallery/) · [Version française](https://lkrypton.github.io/ashford-gallery/?lang=fr)
 
-Blender previews of the SIA headquarters in Los Santos. Filter by building, floor or space, then open a view and swipe or use the arrow keys to explore. Use the link icon to share a specific view.
+Selected architectural renders and a room-by-room progress report for the three buildings. The images use presentation lighting. Final in-game checks are pending.
 
-[![Executive Office](images/executive-office.webp)](https://lkrypton.github.io/ashford-gallery/#executive-office)
+[![Main reception](views/atrium.webp)](https://lkrypton.github.io/ashford-gallery/#view-atrium)
