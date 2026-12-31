@@ -19,6 +19,28 @@
  ],
  "rooms": [
   {
+   "code": "c28b",
+   "title": "K9",
+   "date": "2026-12-31",
+   "film": "films/c28b.mp4",
+   "poster": "films/c28b.webp",
+   "stills": [
+    "stills/c28b-1.webp",
+    "stills/c28b-2.webp",
+    "stills/c28b-3.webp",
+    "stills/c28b-4.webp",
+    "stills/c28b-5.webp"
+   ],
+   "points": [
+    "Four kennels with round bars, raised beds and names in steel",
+    "A wash tub with a ramp, a grooming table and a drain channel along the kennels",
+    "A wall of photographs with Biscuit and his medal in the middle",
+    "Leads, vests, a training sleeve and a steel safe for scent samples",
+    "The unit's seal in the floor, and again on the wall above the leads and harnesses"
+   ],
+   "v": "12311643"
+  },
+  {
    "code": "a07",
    "title": "Visitor lounge",
    "date": "2026-12-31",
