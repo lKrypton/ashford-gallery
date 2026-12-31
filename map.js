@@ -22,7 +22,7 @@ const homeOf = c => Object.keys(P.floors).find(f => roomsOf(f).some(r => r.code 
 const roomOf = c => roomsOf(homeOf(c)).find(r => r.code === c)
 const doneOf = c => D.rooms.find(r => r.code === c || r.also?.includes(c))
 const stateOf = c => doneOf(c) ? 'done' : D.work.includes(c) ? 'work' : ''
-const nameOf = c => doneOf(c) ? textOf(doneOf(c)).title : tr(roomOf(c).name)
+const nameOf = c => { const d = doneOf(c); return d?.code === c ? textOf(d).title : tr(roomOf(c).name) }   // a room filmed with another one keeps its own name
 const freshOf = c => { const d = doneOf(c), i = d && D.updates[0]?.items.find(q => q.code === d.code); return i ? i.new ? 'new' : 'changed' : '' }
 const tag = c => freshOf(c) ? `<i class="tag ${freshOf(c)}">${t(freshOf(c))}</i>` : ''
 const buildingOf = f => P.buildings.find(b => b.floors.includes(f))

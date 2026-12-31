@@ -29,12 +29,12 @@
  "Lobby, upper part": "Hall, partie haute",
  "Cafe": "Cafétéria",
  "Meeting room": "Salle de réunion",
- "Lounge": "Salon",
+ "Lounge": "Salon d’attente",
  "Pantry": "Office",
  "Assistant Director": "Directeur assistant",
  "Chief of Staff": "Chief of Staff",
  "Admin support": "Secrétariat",
- "Foyer": "Palier",
+ "Foyer": "Vestibule",
  "Director": "Directeur",
  "Break": "Pause",
  "Projection": "Projection",
@@ -89,5 +89,7 @@
  "First floor": "1er étage",
  "Second floor": "2e étage",
  "Lower floor": "Rez-de-chaussée",
- "Upper floor": "1er étage"
+ "Upper floor": "1er étage",
+ "Board room": "Salle du conseil",
+ "Quiet corner": "Coin calme"
 }
