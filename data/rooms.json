@@ -4,15 +4,125 @@
   "a19b",
   "a19c",
   "a19f",
-  "b04",
-  "c22",
-  "c23",
-  "c24",
   "a11",
   "a12",
-  "a28"
+  "a28",
+  "b04",
+  "c18",
+  "c20",
+  "c19",
+  "c21",
+  "c08",
+  "c09"
  ],
  "rooms": [
+  {
+   "code": "a03",
+   "title": "Lobby",
+   "date": "2026-12-31",
+   "film": "films/a03.mp4",
+   "poster": "films/a03.webp",
+   "stills": [
+    "stills/a03-1.webp",
+    "stills/a03-2.webp",
+    "stills/a03-3.webp",
+    "stills/a03-4.webp",
+    "stills/a03-5.webp"
+   ],
+   "points": [
+    "The agency logo hangs on the wall as a relief and lies in the floor as a stone inlay, on one line",
+    "Large slabs of polished grey marble with a dark border",
+    "Double height, with the supervisor offices looking down through glass",
+    "Memorial Wall on the main wall: six steel stars under the name of the agency, a name below each",
+    "Reception and security check can be seen through the glass on both sides"
+   ],
+   "fr": {
+    "title": "Hall d’entrée",
+    "points": [
+     "Le logo de l’agence est en relief sur le mur et incrusté en pierre dans le sol, sur le même axe",
+     "De grandes dalles de marbre gris poli avec une bordure sombre",
+     "Double hauteur, avec les bureaux des superviseurs derrière des vitres à l’étage",
+     "Le « Memorial Wall » sur le mur principal : six étoiles en acier sous le nom de l’agence, un nom sous chacune",
+     "L’accueil et le contrôle de sécurité se voient à travers le verre, de chaque côté"
+    ]
+   },
+   "also": [
+    "a13"
+   ],
+   "v": "12312226"
+  },
+  {
+   "code": "a01",
+   "title": "Ground hall",
+   "date": "2026-12-31",
+   "film": "films/a01.mp4",
+   "poster": "films/a01.webp",
+   "stills": [
+    "stills/a01-1.webp",
+    "stills/a01-2.webp",
+    "stills/a01-3.webp",
+    "stills/a01-4.webp",
+    "stills/a01-5.webp",
+    "stills/a01-6.webp",
+    "stills/a01-7.webp",
+    "stills/a01-8.webp"
+   ],
+   "points": [
+    "Sixty-two metres that read as six rooms: ceilings from 2.70 to 4.36 m, deep round portals in stone and dark walnut, a planted court at the east end",
+    "A thin line of light runs in the floor and in the ceiling, breaks at every door and turns to the lift",
+    "Your photograph from the roof at dusk hangs over the long blue bench, under its own light",
+    "The round vault door of 1949 at the west end opens: behind it a small steel strong room with 240 numbered boxes, a table and an empty shelf, free for your own surprises",
+    "Four cases with a cipher machine, a tape recorder and a radio in a suitcase; the last case is still empty"
+   ],
+   "fr": {
+    "title": "Couloir du rez-de-chaussée",
+    "points": [
+     "Soixante-deux mètres qui se lisent comme six pièces : plafonds de 2,70 à 4,36 m, portails profonds et arrondis en pierre et noyer foncé, un patio planté au bout côté est",
+     "Une fine ligne de lumière court au sol et au plafond, s’arrête à chaque porte et tourne vers l’ascenseur",
+     "Votre photo du toit au crépuscule est accrochée au-dessus de la longue banquette bleue, sous son propre éclairage",
+     "La porte ronde de la chambre forte de 1949, au bout côté ouest, s’ouvre : derrière elle, une petite pièce en acier avec 240 casiers numérotés, une table et une étagère vide, libre pour vos propres surprises",
+     "Quatre vitrines avec une machine à chiffrer, un magnétophone et une radio dans une valise ; la dernière est encore vide"
+    ]
+   },
+   "v": "12312225"
+  },
+  {
+   "code": "c23",
+   "title": "Cell block, cells and airlock",
+   "date": "2026-12-31",
+   "film": "films/c23.mp4",
+   "poster": "films/c23.webp",
+   "stills": [
+    "stills/c23-1.webp",
+    "stills/c23-2.webp",
+    "stills/c23-3.webp",
+    "stills/c23-4.webp",
+    "stills/c23-5.webp",
+    "stills/c23-6.webp"
+   ],
+   "points": [
+    "Five cells on one curve, with round tables bolted to the floor in front of them and wide ways around",
+    "Smooth round bars with a collar at every weld, a lock box and a meal hatch in every sliding door",
+    "A raised officer's desk that sees all five doors, with a board of names you can change yourself",
+    "Five guests, five stories: one bed is made to the millimetre, one wall counts the days, one shoe stayed behind",
+    "An airlock with two doors, a camera, a call point and a drop box for weapons"
+   ],
+   "fr": {
+    "title": "Zone cellules et sas sécurisé",
+    "points": [
+     "Cinq cellules sur une même courbe, avec des tables rondes fixées au sol devant elles et de larges passages autour",
+     "Des barreaux ronds et lisses avec une bague à chaque soudure, un boîtier de serrure et un passe-plat dans chaque porte coulissante",
+     "Un poste de garde surélevé qui voit les cinq portes, avec un tableau de noms que vous pouvez changer vous-même",
+     "Cinq occupants, cinq histoires : un lit fait au millimètre, un mur qui compte les jours, une chaussure oubliée",
+     "Un sas à deux portes, avec caméra, interphone et casiers de dépôt pour les armes"
+    ]
+   },
+   "also": [
+    "c24",
+    "c22"
+   ],
+   "v": "12312135"
+  },
   {
    "code": "a20",
    "title": "Lounge",
@@ -387,41 +497,6 @@
    }
   },
   {
-   "code": "a03",
-   "title": "Lobby",
-   "date": "2026-12-31",
-   "film": "films/a03.mp4",
-   "poster": "films/a03.webp",
-   "stills": [
-    "stills/a03-1.webp",
-    "stills/a03-2.webp",
-    "stills/a03-3.webp",
-    "stills/a03-4.webp",
-    "stills/a03-5.webp"
-   ],
-   "points": [
-    "The agency logo hangs on the wall as a relief and lies in the floor as a stone inlay, on one line",
-    "Large slabs of polished grey marble with a dark border",
-    "Double height, with the supervisor offices looking down through glass",
-    "Memorial wall with nine stars",
-    "Reception and security check can be seen through the glass on both sides"
-   ],
-   "also": [
-    "a13"
-   ],
-   "v": "12311931",
-   "fr": {
-    "title": "Hall d’entrée",
-    "points": [
-     "Le logo de l’agence est en relief sur le mur et incrusté en pierre dans le sol, sur le même axe",
-     "De grandes dalles de marbre gris poli avec une bordure sombre",
-     "Double hauteur, avec les bureaux des superviseurs derrière des vitres à l’étage",
-     "Un mur commémoratif avec neuf étoiles",
-     "L’accueil et le contrôle de sécurité se voient à travers le verre, de chaque côté"
-    ]
-   }
-  },
-  {
    "code": "a05",
    "title": "Security check",
    "date": "2026-12-31",
@@ -564,39 +639,6 @@
      "Portes en métal brossé sombre, avec l’étage et la flèche en vert au-dessus et à côté",
      "Une cabine en noyer foncé aux angles arrondis, sous un plafond lumineux",
      "Tous les boutons sont là et imprimés : étages avec leurs noms, portes, alarme, clé, arrêt d’urgence"
-    ]
-   }
-  },
-  {
-   "code": "a01",
-   "title": "Ground hall",
-   "date": "2026-12-31",
-   "film": "films/a01.mp4",
-   "poster": "films/a01.webp",
-   "stills": [
-    "stills/a01-1.webp",
-    "stills/a01-2.webp",
-    "stills/a01-3.webp",
-    "stills/a01-4.webp",
-    "stills/a01-5.webp",
-    "stills/a01-6.webp"
-   ],
-   "points": [
-    "Sixty-two metres that read as six rooms: ceilings from 2.70 to 4.36 m, deep round portals in stone and dark walnut",
-    "A thin line of light runs in the floor and in the ceiling, breaks at every door and turns to the lift",
-    "Your photograph from the roof at dusk hangs over the long blue bench, under its own light",
-    "The first strong-room door of 1949 closes the west end, a planted court lights the east end",
-    "Four cases with a cipher machine, a tape recorder and a radio in a suitcase; the last case is still empty"
-   ],
-   "v": "12311846",
-   "fr": {
-    "title": "Couloir du rez-de-chaussée",
-    "points": [
-     "Soixante-deux mètres qui se lisent comme six pièces : plafonds de 2,70 à 4,36 m, portails profonds et arrondis en pierre et noyer foncé",
-     "Une fine ligne de lumière court au sol et au plafond, s’arrête à chaque porte et tourne vers l’ascenseur",
-     "Votre photo du toit au crépuscule est accrochée au-dessus de la longue banquette bleue, sous son propre éclairage",
-     "La porte de la première chambre forte, de 1949, ferme le côté ouest ; un patio planté éclaire le côté est",
-     "Quatre vitrines avec une machine à chiffrer, un magnétophone et une radio dans une valise ; la dernière est encore vide"
     ]
    }
   },
@@ -882,6 +924,25 @@
   }
  ],
  "updates": [
+  {
+   "at": "2026-12-31T22:27+03:00",
+   "items": [
+    {
+     "code": "c23",
+     "new": true
+    },
+    {
+     "code": "a03",
+     "en": "Memorial Wall with six stars on the main wall",
+     "fr": "« Memorial Wall » avec six étoiles sur le mur principal"
+    },
+    {
+     "code": "a01",
+     "en": "The vault door opens",
+     "fr": "La porte de la chambre forte s’ouvre"
+    }
+   ]
+  },
   {
    "at": "2026-12-31T20:51+03:00",
    "items": [
