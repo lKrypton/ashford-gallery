@@ -1,14 +1,60 @@
 {
  "work": [
-  "a03",
-  "a13",
-  "a90",
+  "a04",
+  "a05",
+  "a07",
+  "a08",
   "c31",
   "c26",
   "c28",
+  "c28b",
   "c30"
  ],
  "rooms": [
+  {
+   "code": "a03",
+   "title": "Lobby",
+   "date": "2026-12-31",
+   "film": "films/a03.mp4",
+   "poster": "films/a03.webp",
+   "stills": [
+    "stills/a03-1.webp",
+    "stills/a03-2.webp",
+    "stills/a03-3.webp",
+    "stills/a03-4.webp",
+    "stills/a03-5.webp"
+   ],
+   "points": [
+    "The seal in the floor lines up with the seal on the wall",
+    "Double height, with the supervisor offices looking down through glass",
+    "Memorial wall with nine stars",
+    "Speed gates lead to the security check"
+   ],
+   "also": [
+    "a13"
+   ],
+   "v": "12311451"
+  },
+  {
+   "code": "a90",
+   "title": "Front entrance",
+   "date": "2026-12-31",
+   "film": "films/a90.mp4",
+   "poster": "films/a90.webp",
+   "stills": [
+    "stills/a90-1.webp",
+    "stills/a90-2.webp",
+    "stills/a90-3.webp",
+    "stills/a90-4.webp"
+   ],
+   "points": [
+    "Stone portal with a navy frame and a walnut ceiling",
+    "Guard post beside the door",
+    "The seal and the building name are lit at night",
+    "Bollards keep vehicles off the forecourt"
+   ],
+   "v": "12311451"
+  },
   {
    "code": "c27",
    "title": "Theatre 1",

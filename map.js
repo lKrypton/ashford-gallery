@@ -5,21 +5,22 @@ let P, D, floor, code, shots = [], shot = 0
 const roomsOf = f => P.floors[f].rooms
 const homeOf = c => Object.keys(P.floors).find(f => roomsOf(f).some(r => r.code === c && !r.home))
 const roomOf = c => roomsOf(homeOf(c)).find(r => r.code === c)
-const doneOf = c => D.rooms.find(r => r.code === c)
+const doneOf = c => D.rooms.find(r => r.code === c || r.also?.includes(c))
 const stateOf = c => doneOf(c) ? 'done' : D.work.includes(c) ? 'work' : ''
 const nameOf = c => doneOf(c)?.title || roomOf(c).name
 const buildingOf = f => P.buildings.find(b => b.floors.includes(f))
 const placeOf = c => { const f = homeOf(c); return `Building ${f[0]}, ${P.floors[f].name.toLowerCase()}` }
 
-// a name fits on one line, on two, or stays off the drawing
+// a name fits on one line, on two, a little smaller, or stays off the drawing
 function label(r, size) {
-  const name = doneOf(r.code)?.title || r.name, wide = s => s.length * size * .5, [w, h] = r.fit, [x, y] = r.at, put = (s, dy) => `<text x="${x}" y="${y + dy}" font-size="${size}">${esc(s)}</text>`
+  const name = doneOf(r.code)?.title || r.name, wide = s => s.length * size * .48, [w, h] = r.fit, [x, y] = r.at, put = (s, dy) => `<text x="${x}" y="${y + dy}" font-size="${size}">${esc(s)}</text>`
   if (wide(name) <= w && size <= h) return put(name, size * .35)
   const words = name.split(' '), cut = words.map((_, i) => [words.slice(0, i).join(' '), words.slice(i).join(' ')]).slice(1).sort((a, b) => Math.max(...a.map(s => s.length)) - Math.max(...b.map(s => s.length)))[0]
   return cut && Math.max(...cut.map(wide)) <= w && size * 2.3 <= h ? put(cut[0], -size * .2) + put(cut[1], size * .95) : ''
 }
+const named = (r, size) => label(r, size) || label(r, size * .85) || label(r, size * .74)
 const drawing = (f, size) => `<defs><pattern id="tread" width=".6" height=".6" patternUnits="userSpaceOnUse"><path d="M0 0V.6" stroke="#46525f" stroke-width=".16"/></pattern></defs><path class="slab" d="${P.floors[f].slab}"/><path class="doors" d="${P.floors[f].doors}"/>` +
-  roomsOf(f).map(r => `<a href="#${r.code}" tabindex="-1" data-code="${r.code}" class="${r.kind} ${stateOf(r.code)} ${r.code === code ? 'on' : ''}"><title>${esc(nameOf(r.code))}</title><path class="room" d="${r.d}"/>${r.kind === 'stair' ? `<path class="mark" fill="url(#tread)" d="${r.d}"/>` : ''}${r.kind === 'stair' ? '' : label(r, size)}</a>`).join('')
+  roomsOf(f).map(r => `<a href="#${r.code}" tabindex="-1" data-code="${r.code}" class="${r.kind} ${stateOf(r.code)} ${r.code === code ? 'on' : ''}"><title>${esc(nameOf(r.code))}</title><path class="room" d="${r.d}"/>${r.kind === 'stair' ? `<path class="mark" fill="url(#tread)" d="${r.d}"/>` : ''}${r.kind === 'stair' ? '' : named(r, size)}</a>`).join('')
 const mini = c => { const f = P.floors[homeOf(c)]; return `<svg class="mini" ${box(f.view)} aria-hidden="true"><path d="${f.slab}"/><path class="on" d="${roomOf(c).d}"/></svg>` }
 
 function drawPlan() {
