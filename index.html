@@ -2,40 +2,30 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ashford · SIA</title>
-<meta name="theme-color" content="#0b0c0d">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Ashford · SIA">
-<meta property="og:url" content="https://lkrypton.github.io/ashford-gallery/">
-<meta property="og:image" content="https://lkrypton.github.io/ashford-gallery/frames/aisle.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Special Intelligence Agency: map progress</title>
+<meta name="description" content="Walk the three buildings floor by floor and open every finished room.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0d10">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="photos.css">
-<script src="photos.js" defer></script>
+<link rel="preload" href="fonts/overpass-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="map.css">
 </head>
 <body>
-<section id="rooms" aria-label="Finished rooms">
-<!-- newest room first -->
-<article id="room-theatre"><video controls playsinline muted preload="none" poster="films/theatre.webp?v=8712230" width="1920" height="1080" src="films/theatre.mp4?v=8712230"></video><div><time>31 December 2026</time><h2>Theatre 1</h2><p>Medical wing, first floor</p><ul><li>Ceiling service column, supply air, fire detection and sprinklers</li><li>Light and climate panel, sensors and call points at both doors</li><li>Scrub bay with lead aprons, drain and wall fittings</li><li>Soft wall joints, coved floor and wear where people really walk</li></ul></div></article>
-</section>
+<a class="skip" href="#stage">Skip to the room</a>
+<header><img src="mark.svg" alt="" width="36" height="36"><p>Special Intelligence Agency</p><p id="updated"></p></header>
 <main>
-<a href="frames/aisle.webp" id="aisle"><img src="frames/aisle.webp" alt="Staff quarters" width="1920" height="1080" fetchpriority="high"></a>
-<a href="frames/linen.webp" id="linen"><img src="frames/linen.webp" alt="Bedside lamps and privacy screens" width="1920" height="1080"></a>
-<a href="frames/mirror.webp" id="mirror"><img src="frames/mirror.webp" alt="Washroom" width="1920" height="1080"></a>
-<a href="frames/dining.webp" id="dining"><img src="frames/dining.webp" alt="Staff dining room" width="1920" height="1080"></a>
-<a href="frames/training.webp" id="training"><img src="frames/training.webp" alt="Training room" width="1920" height="1080"></a>
-<a href="frames/infirmary.webp" id="infirmary"><img src="frames/infirmary.webp" alt="Recovery ward" width="1920" height="1080"></a>
-<a href="frames/surgery.webp" id="surgery"><img src="frames/surgery.webp" alt="Operating theatre" width="1920" height="1080"></a>
-<a href="frames/research.webp" id="research"><img src="frames/research.webp" alt="Laboratory" width="1920" height="1080"></a>
+<nav id="plan" aria-label="Buildings, floors and rooms">
+  <div class="where"><svg id="site" aria-hidden="true"></svg><div id="buildings"></div></div>
+  <div id="floors"></div>
+  <svg id="floor" aria-hidden="true"></svg>
+  <ul id="legend"><li class="done">Finished</li><li class="work">In work now</li><li>Not finished yet</li></ul>
+  <ul id="rooms"></ul>
+</nav>
+<section id="stage" tabindex="-1" aria-live="polite"></section>
+<section id="finished" hidden><h2>Finished rooms</h2><div id="cards"></div></section>
 </main>
-<dialog aria-label="Ashford">
-  <img class="full" alt="">
-  <button id="exit" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
-  <button id="back" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
-  <button id="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
-  <div id="strip"></div>
-</dialog>
+<dialog id="photo" aria-label="Photo"><img alt=""><button id="exit" aria-label="Close">&times;</button><button id="back" aria-label="Previous photo">&larr;</button><button id="next" aria-label="Next photo">&rarr;</button></dialog>
+<script src="map.js"></script>
 </body>
 </html>

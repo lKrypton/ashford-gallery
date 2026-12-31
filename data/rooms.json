@@ -1,0 +1,34 @@
+{
+ "work": [
+  "a03",
+  "a13",
+  "a90",
+  "c31",
+  "c26",
+  "c28",
+  "c30"
+ ],
+ "rooms": [
+  {
+   "code": "c27",
+   "title": "Theatre 1",
+   "date": "2026-12-31",
+   "film": "films/c27.mp4",
+   "poster": "films/c27.webp",
+   "stills": [
+    "stills/c27-1.webp",
+    "stills/c27-2.webp",
+    "stills/c27-3.webp",
+    "stills/c27-4.webp"
+   ],
+   "points": [
+    "Surgical lights and the supply arm hang from a real ceiling raft",
+    "Operating table, anaesthesia trolley, monitors and gas rail",
+    "Scrub bay behind frosted glass",
+    "New wall, floor and metal surfaces with real relief"
+   ],
+   "v": "12311359"
+  }
+ ],
+ "updated": "2026-12-31"
+}
