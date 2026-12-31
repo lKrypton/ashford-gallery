@@ -32,3 +32,12 @@ svg{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-
 }
 @media(max-height:500px) and (orientation:landscape){.full{height:100%}#strip{display:none}dialog>button{top:50%;height:38px;width:38px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#rooms{max-width:2400px;margin:auto;padding:var(--edge) var(--edge) 0;display:grid;gap:clamp(22px,2.6vw,56px)}
+#rooms:not(:has(article)){display:none}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,19%);gap:clamp(14px,1.7vw,36px);align-items:end;font:400 clamp(15px,.95vw,19px)/1.5 "Segoe UI",system-ui,sans-serif;color:#b9bec3}
+article video{display:block;width:100%;aspect-ratio:16/9;background:#1c1d1e}
+article h2{margin:0;font-weight:350;font-size:clamp(25px,2.1vw,46px);line-height:1.12;color:#f1f2f2;letter-spacing:-.01em}
+article p{margin:.35em 0 0}article time{display:block;margin-bottom:.9em;color:#878e95}
+article ul{margin:1.1em 0 .3em;padding:0;list-style:none}article li{padding:.42em 0;border-top:1px solid #ffffff1c}
+#rooms+main{margin-top:clamp(22px,2.6vw,56px)}
+@media(max-width:960px){article{grid-template-columns:minmax(0,1fr);gap:14px}article div{padding:0 14px}#rooms{padding-inline:0}}
