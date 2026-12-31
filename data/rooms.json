@@ -11,12 +11,32 @@
   "c14",
   "c15",
   "c16",
-  "c26",
   "c28",
   "c30",
   "c31"
  ],
  "rooms": [
+  {
+   "code": "c26",
+   "title": "Laboratory",
+   "date": "2026-12-31",
+   "film": "films/c26.mp4",
+   "poster": "films/c26.webp",
+   "stills": [
+    "stills/c26-1.webp",
+    "stills/c26-2.webp",
+    "stills/c26-3.webp",
+    "stills/c26-4.webp"
+   ],
+   "points": [
+    "One long island under a floating ring of light, with a working microscope as its centre",
+    "What the lens sees fills a round window on the blue wall",
+    "Fume cupboard with a steel duct that really leaves through the ceiling",
+    "Night Heron: a bagged floor mat, its dirt in five dishes, and a map with Pier 9 circled",
+    "Every bottle, sample box and archive carton carries its own printed label"
+   ],
+   "v": "12311654"
+  },
   {
    "code": "c27",
    "title": "Theatre 1",
