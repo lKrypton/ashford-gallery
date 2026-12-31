@@ -3,8 +3,6 @@
   "a01",
   "a02",
   "a06",
-  "a04",
-  "a05",
   "a14",
   "a16",
   "a18",
@@ -12,10 +10,119 @@
   "c15",
   "c16",
   "c28",
-  "c30",
-  "c31"
+  "c30"
  ],
  "rooms": [
+  {
+   "code": "a03",
+   "title": "Lobby",
+   "date": "2026-12-31",
+   "film": "films/a03.mp4",
+   "poster": "films/a03.webp",
+   "stills": [
+    "stills/a03-1.webp",
+    "stills/a03-2.webp",
+    "stills/a03-3.webp",
+    "stills/a03-4.webp",
+    "stills/a03-5.webp"
+   ],
+   "points": [
+    "The agency logo hangs on the wall as a relief and lies in the floor as a stone inlay, on one line",
+    "Large slabs of polished grey marble with a dark border",
+    "Double height, with the supervisor offices looking down through glass",
+    "Memorial wall with nine stars",
+    "Reception and security check can be seen through the glass on both sides"
+   ],
+   "also": [
+    "a13"
+   ],
+   "v": "12311710"
+  },
+  {
+   "code": "a90",
+   "title": "Front entrance",
+   "date": "2026-12-31",
+   "film": "films/a90.mp4",
+   "poster": "films/a90.webp",
+   "stills": [
+    "stills/a90-1.webp",
+    "stills/a90-2.webp",
+    "stills/a90-3.webp",
+    "stills/a90-4.webp"
+   ],
+   "points": [
+    "Stone portal with a navy frame and a walnut ceiling",
+    "The agency logo as a relief beside the door, lit at night",
+    "Guard post beside the door",
+    "Bollards keep vehicles off the forecourt"
+   ],
+   "v": "12311709"
+  },
+  {
+   "code": "a04",
+   "title": "Reception",
+   "date": "2026-12-31",
+   "film": "films/a04.mp4",
+   "poster": "films/a04.webp",
+   "stills": [
+    "stills/a04-1.webp",
+    "stills/a04-2.webp",
+    "stills/a04-3.webp",
+    "stills/a04-4.webp",
+    "stills/a04-5.webp"
+   ],
+   "points": [
+    "One grey marble counter on the axis of the lobby, held by a walnut wall that is lit through its joints",
+    "The lobby's grey marble slabs run on, with darker stone under the counter",
+    "A lower end at wheelchair height, with the visitor book and the badges",
+    "Two work places with their own screens, phones and notes; one seat is empty until four",
+    "The way to the visitors' lounge leads round the counter"
+   ],
+   "v": "12311709"
+  },
+  {
+   "code": "a05",
+   "title": "Security check",
+   "date": "2026-12-31",
+   "film": "films/a05.mp4",
+   "poster": "films/a05.webp",
+   "stills": [
+    "stills/a05-1.webp",
+    "stills/a05-2.webp",
+    "stills/a05-3.webp",
+    "stills/a05-4.webp",
+    "stills/a05-5.webp"
+   ],
+   "points": [
+    "Walk-through detector and bag scanner on one line from the lobby",
+    "The operator's screen shows the bag on the belt, with one thing marked for a check",
+    "A lit counter for sampling, the hand detector and the things people had to leave",
+    "Low glass leads everyone to the gate, with a wide way beside it"
+   ],
+   "v": "12311709"
+  },
+  {
+   "code": "c31",
+   "title": "Recovery",
+   "date": "2026-12-31",
+   "film": "films/c31.mp4",
+   "poster": "films/c31.webp",
+   "stills": [
+    "stills/c31-1.webp",
+    "stills/c31-2.webp",
+    "stills/c31-3.webp",
+    "stills/c31-4.webp",
+    "stills/c31-5.webp"
+   ],
+   "points": [
+    "Two beds under wooden canopies that rise out of the wall and fold over the pillow",
+    "One life in the light: flowers, slippers, cards, one of them signed with a paw. The other bed has nothing",
+    "Night desk with both pulses on its screen, facing the beds",
+    "A window of evening light that never goes dark",
+    "The glass cabinet, the soap, the bed keys and every socket are printed and readable up close"
+   ],
+   "v": "12311709"
+  },
   {
    "code": "c26",
    "title": "Laboratory",
@@ -120,50 +227,6 @@
     "\"Please wait here. Someone will come for you.\""
    ],
    "v": "12311638"
-  },
-  {
-   "code": "a03",
-   "title": "Lobby",
-   "date": "2026-12-31",
-   "film": "films/a03.mp4",
-   "poster": "films/a03.webp",
-   "stills": [
-    "stills/a03-1.webp",
-    "stills/a03-2.webp",
-    "stills/a03-3.webp",
-    "stills/a03-4.webp",
-    "stills/a03-5.webp"
-   ],
-   "points": [
-    "The seal in the floor lines up with the seal on the wall",
-    "Double height, with the supervisor offices looking down through glass",
-    "Memorial wall with nine stars",
-    "Speed gates lead to the security check"
-   ],
-   "also": [
-    "a13"
-   ],
-   "v": "12311451"
-  },
-  {
-   "code": "a90",
-   "title": "Front entrance",
-   "date": "2026-12-31",
-   "film": "films/a90.mp4",
-   "poster": "films/a90.webp",
-   "stills": [
-    "stills/a90-1.webp",
-    "stills/a90-2.webp",
-    "stills/a90-3.webp",
-    "stills/a90-4.webp"
-   ],
-   "points": [
-    "Stone portal with a navy frame and a walnut ceiling",
-    "Guard post beside the door",
-    "The seal and the building name are lit at night",
-    "Bollards keep vehicles off the forecourt"
-   ],
-   "v": "12311451"
   }
  ],
  "updated": "2026-12-31"
