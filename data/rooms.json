@@ -2,7 +2,6 @@
  "work": [
   "a04",
   "a05",
-  "a07",
   "a08",
   "c31",
   "c26",
@@ -11,6 +10,26 @@
   "c30"
  ],
  "rooms": [
+  {
+   "code": "a07",
+   "title": "Visitor lounge",
+   "date": "2026-12-31",
+   "film": "films/a07.mp4",
+   "poster": "films/a07.webp",
+   "stills": [
+    "stills/a07-1.webp",
+    "stills/a07-2.webp",
+    "stills/a07-3.webp",
+    "stills/a07-4.webp"
+   ],
+   "points": [
+    "A round room: two sofas cut from one ring, a round carpet, a halo of light under a shallow dome",
+    "Three lit walnut arches in a wall of soft flutes: telephone, leaflets, water",
+    "Leaflets, phone keys and paper cups you can read up close",
+    "\"Please wait here. Someone will come for you.\""
+   ],
+   "v": "12311638"
+  },
   {
    "code": "a03",
    "title": "Lobby",
