@@ -1,36 +1,53 @@
 const $ = s => document.querySelector(s), esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt()};`)
 const box = v => `viewBox="${v.join(' ')}" style="--r:${v[2]}/${v[3]}"`
-let P, D, floor, code, shots = [], shot = 0
+let P, D, F, L, floor, code, shots = [], shot = 0
+
+// every word of the page itself; room names and points come from data/
+const WORDS = {
+  en: { page: 'Special Intelligence Agency: map progress', skip: 'Skip to the room', plan: 'Buildings, floors and rooms', done: 'Finished', work: 'In work now', later: 'Not finished yet', finished: 'Finished rooms', latest: 'Latest update', earlier: 'Earlier updates', new: 'New', changed: 'Updated', lang: 'Language',
+    building: 'Building', back: 'Back to the plan', photo: (i, r) => `Photo ${i} of ${r}`, photos: 'Photo', close: 'Close', prev: 'Previous photo', next: 'Next photo', soon: 'The film and the photos of this room appear here when it is done.', open: 'Open',
+    count: (n, c) => [n && `${n} new room${n > 1 ? 's' : ''}`, c && `${c} updated`].filter(Boolean).join(', ') },
+  fr: { page: 'Special Intelligence Agency\u00a0: avancement de la map', skip: 'Aller à la pièce', plan: 'Bâtiments, étages et pièces', done: 'Terminé', work: 'En cours', later: 'Pas encore terminé', finished: 'Pièces terminées', latest: 'Dernière mise à jour', earlier: 'Mises à jour précédentes', new: 'Nouveau', changed: 'Mis à jour', lang: 'Langue',
+    building: 'Bâtiment', back: 'Retour au plan', photo: (i, r) => `Photo ${i}, ${r}`, photos: 'Photo', close: 'Fermer', prev: 'Photo précédente', next: 'Photo suivante', soon: 'La vidéo et les photos de cette pièce apparaîtront ici quand elle sera terminée.', open: 'Voir\u00a0:',
+    count: (n, c) => [n && `${n} nouvelle${n > 1 ? 's' : ''} pièce${n > 1 ? 's' : ''}`, c && `${c} mise${c > 1 ? 's' : ''} à jour`].filter(Boolean).join(', ') },
+}
+const t = k => WORDS[L][k], tr = s => L === 'fr' && F[s] || s, textOf = d => L === 'fr' && d.fr || d
+function speak(l) {
+  L = l; document.documentElement.lang = l; document.title = t('page'); document.querySelectorAll('[data-t]').forEach(e => e.textContent = t(e.dataset.t)); document.querySelectorAll('[data-label]').forEach(e => e.setAttribute('aria-label', t(e.dataset.label)))
+  document.querySelectorAll('#lang button').forEach(b => b.setAttribute('aria-pressed', b.lang === l))
+}
 
 const roomsOf = f => P.floors[f].rooms
 const homeOf = c => Object.keys(P.floors).find(f => roomsOf(f).some(r => r.code === c && !r.home))
 const roomOf = c => roomsOf(homeOf(c)).find(r => r.code === c)
 const doneOf = c => D.rooms.find(r => r.code === c || r.also?.includes(c))
 const stateOf = c => doneOf(c) ? 'done' : D.work.includes(c) ? 'work' : ''
-const nameOf = c => doneOf(c)?.title || roomOf(c).name
+const nameOf = c => doneOf(c) ? textOf(doneOf(c)).title : tr(roomOf(c).name)
+const freshOf = c => { const d = doneOf(c), i = d && D.updates[0]?.items.find(q => q.code === d.code); return i ? i.new ? 'new' : 'changed' : '' }
+const tag = c => freshOf(c) ? `<i class="tag ${freshOf(c)}">${t(freshOf(c))}</i>` : ''
 const buildingOf = f => P.buildings.find(b => b.floors.includes(f))
-const placeOf = c => { const f = homeOf(c); return `Building ${f[0]}, ${P.floors[f].name.toLowerCase()}` }
+const placeOf = c => { const f = homeOf(c); return `${t('building')} ${f[0]}, ${tr(P.floors[f].name).toLowerCase()}` }
 
 // a name fits on one line, on two, a little smaller, or stays off the drawing
 function label(r, size) {
-  const name = doneOf(r.code)?.title || r.name, wide = s => s.length * size * .48, [w, h] = r.fit, [x, y] = r.at, put = (s, dy) => `<text x="${x}" y="${y + dy}" font-size="${size}">${esc(s)}</text>`
+  const name = nameOf(r.code), wide = s => s.length * size * .48, [w, h] = r.fit, [x, y] = r.at, put = (s, dy) => `<text x="${x}" y="${y + dy}" font-size="${size}">${esc(s)}</text>`
   if (wide(name) <= w && size <= h) return put(name, size * .35)
   const words = name.split(' '), cut = words.map((_, i) => [words.slice(0, i).join(' '), words.slice(i).join(' ')]).slice(1).sort((a, b) => Math.max(...a.map(s => s.length)) - Math.max(...b.map(s => s.length)))[0]
   return cut && Math.max(...cut.map(wide)) <= w && size * 2.3 <= h ? put(cut[0], -size * .2) + put(cut[1], size * .95) : ''
 }
 const named = (r, size) => label(r, size) || label(r, size * .85) || label(r, size * .74)
 const drawing = (f, size) => `<defs><pattern id="tread" width=".6" height=".6" patternUnits="userSpaceOnUse"><path d="M0 0V.6" stroke="#46525f" stroke-width=".16"/></pattern></defs><path class="slab" d="${P.floors[f].slab}"/><path class="doors" d="${P.floors[f].doors}"/>` +
-  roomsOf(f).map(r => `<a href="#${r.code}" tabindex="-1" data-code="${r.code}" class="${r.kind} ${stateOf(r.code)} ${r.code === code ? 'on' : ''}"><title>${esc(nameOf(r.code))}</title><path class="room" d="${r.d}"/>${r.kind === 'stair' ? `<path class="mark" fill="url(#tread)" d="${r.d}"/>` : ''}${r.kind === 'stair' ? '' : named(r, size)}</a>`).join('')
+  roomsOf(f).map(r => `<a href="#${r.code}" tabindex="-1" data-code="${r.code}" class="${r.kind} ${stateOf(r.code)} ${freshOf(r.code) && 'fresh'} ${r.code === code ? 'on' : ''}"><title>${esc(nameOf(r.code))}</title><path class="room" d="${r.d}"/>${r.kind === 'stair' ? `<path class="mark" fill="url(#tread)" d="${r.d}"/>` : ''}${r.kind === 'stair' ? '' : named(r, size)}</a>`).join('')
 const mini = c => { const f = P.floors[homeOf(c)]; return `<svg class="mini" ${box(f.view)} aria-hidden="true"><path d="${f.slab}"/><path class="on" d="${roomOf(c).d}"/></svg>` }
 
 function drawPlan() {
   const b = buildingOf(floor), f = P.floors[floor], svg = $('#floor')
   $('#site').setAttribute('viewBox', P.site.view.join(' ')); $('#site').style.setProperty('--r', `${P.site.view[2]}/${P.site.view[3]}`)
   $('#site').innerHTML = P.buildings.map(q => { const s = P.site.shapes[q.id]; return `<a href="#${q.floors[0]}" tabindex="-1" class="${q === b ? 'on' : ''}"><path d="${s.d}"/><text x="${s.at[0]}" y="${s.at[1] + 4}">${q.id}</text></a>` }).join('')
-  $('#buildings').innerHTML = P.buildings.map(q => `<a href="#${q.floors[0]}" ${q === b ? 'class="on" aria-current="true"' : ''}><b>${q.id}</b>${q.name}</a>`).join('')
-  $('#floors').innerHTML = b.floors.map(q => `<a href="#${q}" ${q === floor ? 'class="on" aria-current="true"' : ''}>${P.floors[q].name}</a>`).join('')
+  $('#buildings').innerHTML = P.buildings.map(q => `<a href="#${q.floors[0]}" ${q === b ? 'class="on" aria-current="true"' : ''}><b>${q.id}</b>${tr(q.name)}</a>`).join('')
+  $('#floors').innerHTML = b.floors.map(q => `<a href="#${q}" ${q === floor ? 'class="on" aria-current="true"' : ''}>${tr(P.floors[q].name)}</a>`).join('')
   svg.setAttribute('viewBox', f.view.join(' ')); svg.style.aspectRatio = f.view[2] / f.view[3]; svg.innerHTML = drawing(floor, 12 * f.view[2] / svg.clientWidth)
-  $('#rooms').innerHTML = roomsOf(floor).filter(r => !r.home).map(r => `<li><a href="#${r.code}" data-code="${r.code}" class="${stateOf(r.code)} ${r.code === code ? 'on' : ''}" ${r.code === code ? 'aria-current="true"' : ''}>${esc(nameOf(r.code))}</a></li>`).join('')
+  $('#rooms').innerHTML = roomsOf(floor).filter(r => !r.home).map(r => `<li><a href="#${r.code}" data-code="${r.code}" class="${stateOf(r.code)} ${r.code === code ? 'on' : ''}" ${r.code === code ? 'aria-current="true"' : ''}>${esc(nameOf(r.code))}${tag(r.code)}</a></li>`).join('')
 }
 // the room and its neighbours, large, until its film exists
 function closeUp(c) {
@@ -38,18 +55,27 @@ function closeUp(c) {
   return `<svg class="close" viewBox="${x - w / 2} ${y - w * 9 / 32} ${w} ${w * 9 / 16}" aria-hidden="true">${drawing(f, 13 * w / $('#stage').clientWidth)}</svg>`
 }
 function drawRoom(play) {
-  const d = doneOf(code), top = `<div class="title"><div><h1>${esc(nameOf(code))}</h1><p>${placeOf(code)}</p></div><a href="#${homeOf(code)}" class="to-plan" aria-label="Back to the plan">${mini(code)}</a></div>`, newest = D.rooms[0]
+  const d = doneOf(code), top = `<div class="title"><div><h1>${esc(nameOf(code))}</h1><p>${placeOf(code)}${tag(code)}</p></div><a href="#${homeOf(code)}" class="to-plan" aria-label="${t('back')}">${mini(code)}</a></div>`, newest = D.rooms[0]
   shots = d?.stills || []
   $('#stage').innerHTML = d ? `${top}<video controls playsinline muted loop preload="none" poster="${d.poster}?v=${d.v}" src="${d.film}?v=${d.v}"></video>
-    <div class="stills">${shots.map((s, i) => `<button data-shot="${i}" aria-label="Photo ${i + 1} of ${esc(d.title)}"><img src="${s.replace('.webp', '-s.webp')}?v=${d.v}" alt="" width="480" height="270"></button>`).join('')}</div>
-    <ul class="points">${d.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`
-    : `${top}${closeUp(code)}<p class="wait">${stateOf(code) === 'work' ? 'In work now.' : 'Not finished yet.'} The film and the photos of this room appear here when it is done.</p>${newest ? `<a class="go" href="#${newest.code}">Open ${esc(newest.title)}</a>` : ''}`
+    <div class="stills">${shots.map((s, i) => `<button data-shot="${i}" aria-label="${esc(t('photo')(i + 1, nameOf(code)))}"><img src="${s.replace('.webp', '-s.webp')}?v=${d.v}" alt="" width="480" height="270"></button>`).join('')}</div>
+    <ul class="points">${textOf(d).points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`
+    : `${top}${closeUp(code)}<p class="wait">${t(stateOf(code) === 'work' ? 'work' : 'later')}. ${t('soon')}</p>${newest ? `<a class="go" href="#${newest.code}">${t('open')} ${esc(nameOf(newest.code))}</a>` : ''}`
   if (d && play) $('#stage video').play().catch(() => {})
 }
-const dayOf = s => new Date(s + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })
+const place = () => L === 'fr' ? 'fr-FR' : 'en-GB'
+const dayOf = s => new Date(s).toLocaleDateString(place(), { day: 'numeric', month: 'long' }), timeOf = s => new Date(s).toLocaleTimeString(place(), { hour: '2-digit', minute: '2-digit' })
+// what the last update brought; the ones before it stay folded
+function drawNews() {
+  const [last, ...old] = D.updates; if (!last) return
+  const fresh = last.items.filter(i => i.new).length, when = u => `<time datetime="${u.at}">${dayOf(u.at)}, ${timeOf(u.at)}</time>`
+  $('#news').innerHTML = `<div class="when"><h2>${t('latest')}</h2><p>${when(last)}</p><p>${t('count')(fresh, last.items.length - fresh)}</p></div>
+    <ul>${last.items.map(i => `<li><a href="#${i.code}">${tag(i.code)}<span><b>${esc(nameOf(i.code))}</b>${i[L] ? esc(i[L]) : ''}</span></a></li>`).join('')}</ul>
+    ${old.length ? `<details><summary>${t('earlier')}</summary>${old.map(u => `<p>${when(u)}<span>${u.items.map(i => `<a href="#${i.code}">${esc(nameOf(i.code))}</a>`).join('')}</span></p>`).join('')}</details>` : ''}`
+}
 function drawCards() {
   $('#finished').hidden = D.rooms.length < 2
-  $('#cards').innerHTML = D.rooms.map(r => `<a class="card" href="#${r.code}"><span><img src="${r.poster}?v=${r.v}" alt="" loading="lazy" width="960" height="540"></span><div><div style="display:block;padding:0"><h3>${esc(r.title)}</h3><p>${placeOf(r.code)}</p><p>${dayOf(r.date)}</p></div>${mini(r.code)}</div></a>`).join('')
+  $('#cards').innerHTML = D.rooms.map(r => `<a class="card" href="#${r.code}"><span><img src="${r.poster}?v=${r.v}" alt="" loading="lazy" width="960" height="540">${tag(r.code)}</span><div><div style="display:block;padding:0"><h3>${esc(nameOf(r.code))}</h3><p>${placeOf(r.code)}</p><p>${dayOf(r.date)}</p></div>${mini(r.code)}</div></a>`).join('')
 }
 
 function go(first) {
@@ -76,6 +102,16 @@ $('#photo').onclick = e => { if (e.target === $('#photo')) $('#photo').close() }
 addEventListener('keydown', e => { if ($('#photo').open && e.key.startsWith('Arrow')) open(shot + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1)) })
 new ResizeObserver(() => P && drawPlan()).observe($('#plan'))
 
-Promise.all(['data/plan.json', 'data/rooms.json'].map(u => fetch(u, { cache: 'no-cache' }).then(r => r.json()))).then(([p, d]) => {
-  P = p; D = d; $('#updated').textContent = `Updated ${dayOf(d.updated)}`; go(true); drawCards()
+// language: the link (?lang=fr), then the last choice, then the browser
+const asked = new URLSearchParams(location.search).get('lang'), kept = (() => { try { return localStorage.getItem('lang') } catch { return null } })()
+speak([asked, kept, navigator.language?.slice(0, 2)].find(l => WORDS[l]) || 'en')
+$('#lang').onclick = e => {
+  const l = e.target.closest('button')?.lang; if (!l || l === L) return
+  speak(l); try { localStorage.setItem('lang', l) } catch {}
+  const u = new URL(location); u.searchParams.set('lang', l); history.replaceState(null, '', u)
+  if (P) { const v = $('#stage video'), at = v?.currentTime, on = v && !v.paused; drawNews(); drawPlan(); drawRoom(on); drawCards(); if (at) $('#stage video').currentTime = at }
+}
+
+Promise.all(['data/plan.json', 'data/rooms.json', 'data/fr.json'].map(u => fetch(u, { cache: 'no-cache' }).then(r => r.json()))).then(([p, d, f]) => {
+  P = p; D = d; F = f; drawNews(); go(true); drawCards()
 })

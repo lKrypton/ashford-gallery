@@ -27,7 +27,16 @@
     "A reading place under the gallery with pigeonholes from Lost to Never.",
     "On the last shelf upstairs lies the open file of a visitor nobody can name."
    ],
-   "v": "12311933"
+   "v": "12311933",
+   "fr": {
+    "title": "Salle des archives",
+    "points": [
+     "Deux niveaux de dossiers dans une seule pièce haute, reliés par un escalier en noyer et une galerie en acier",
+     "En bas, des armoires sur rails avec volants ; une allée est ouverte",
+     "Un coin lecture sous la galerie, avec des casiers étiquetés de « Lost » à « Never »",
+     "Sur la dernière étagère, en haut, le dossier ouvert d’un visiteur que personne ne reconnaît"
+    ]
+   }
   },
   {
    "code": "a15",
@@ -48,7 +57,16 @@
     "The table is as the last meeting left it, and the paper stand still remembers a phone number.",
     "Coffee waits in a walnut wall, the sofa group in front of a tall blue one."
    ],
-   "v": "12311932"
+   "v": "12311932",
+   "fr": {
+    "title": "Salle de briefing",
+    "points": [
+     "Une salle ronde en verre au milieu d’un salon plus haut et plus calme",
+     "L’étape 1 de l’opération Night Heron est à l’écran, la carte du port est affichée à côté",
+     "La table est restée comme après la dernière réunion, et le paperboard garde la trace d’un numéro de téléphone",
+     "Le café attend dans un mur en noyer ; les canapés font face à un grand mur bleu"
+    ]
+   }
   },
   {
    "code": "a07",
@@ -68,7 +86,16 @@
     "Leaflets, phone keys and paper cups you can read up close",
     "\"Please wait here. Someone will come for you.\""
    ],
-   "v": "12311932"
+   "v": "12311932",
+   "fr": {
+    "title": "Salon des visiteurs",
+    "points": [
+     "Une pièce ronde : deux canapés taillés dans le même cercle, un tapis rond et un anneau de lumière sous une coupole légère",
+     "Trois arches en noyer éclairées dans un mur cannelé : téléphone, brochures, eau",
+     "Brochures, touches du téléphone et gobelets : tout se lit de près",
+     "« Please wait here. Someone will come for you. »"
+    ]
+   }
   },
   {
    "code": "a03",
@@ -93,7 +120,17 @@
    "also": [
     "a13"
    ],
-   "v": "12311931"
+   "v": "12311931",
+   "fr": {
+    "title": "Hall d’entrée",
+    "points": [
+     "Le logo de l’agence est en relief sur le mur et incrusté en pierre dans le sol, sur le même axe",
+     "De grandes dalles de marbre gris poli avec une bordure sombre",
+     "Double hauteur, avec les bureaux des superviseurs derrière des vitres à l’étage",
+     "Un mur commémoratif avec neuf étoiles",
+     "L’accueil et le contrôle de sécurité se voient à travers le verre, de chaque côté"
+    ]
+   }
   },
   {
    "code": "a05",
@@ -114,7 +151,16 @@
     "A lit counter for sampling, the hand detector and the things people had to leave",
     "Low glass leads everyone to the gate, with a wide way beside it"
    ],
-   "v": "12311931"
+   "v": "12311931",
+   "fr": {
+    "title": "Contrôle de sécurité",
+    "points": [
+     "Portique et scanner à bagages alignés depuis le hall",
+     "L’écran de l’opérateur montre le sac sur le tapis, avec un objet signalé à vérifier",
+     "Un comptoir éclairé pour les prélèvements, le détecteur manuel et les objets retenus à l’entrée",
+     "Des vitrages bas guident tout le monde vers le portique, avec un passage large à côté"
+    ]
+   }
   },
   {
    "code": "c28b",
@@ -136,7 +182,17 @@
     "Leads, vests, a training sleeve and a steel safe for scent samples",
     "The unit's seal in the floor, and again on the wall above the leads and harnesses"
    ],
-   "v": "12311930"
+   "v": "12311930",
+   "fr": {
+    "title": "Unité K9",
+    "points": [
+     "Quatre box avec des barreaux ronds et des couchages surélevés ; les noms des chiens se changent dans un seul fichier",
+     "Une baignoire avec rampe, une table de toilettage et un caniveau le long des box",
+     "Un mur de photos avec Biscuit et sa médaille au centre",
+     "Laisses, gilets, manche d’entraînement et un coffre en acier pour les échantillons d’odeurs",
+     "Le sceau de l’unité dans le sol, et de nouveau au mur au-dessus des laisses et des harnais"
+    ]
+   }
   },
   {
    "code": "a08",
@@ -156,7 +212,16 @@
     "From the courtyard you see the lit waiting room through the glass",
     "Ticket machine, twenty numbered phone lockers and one of your own photographs over the bench"
    ],
-   "v": "12311930"
+   "v": "12311930",
+   "fr": {
+    "title": "Salle d’attente",
+    "points": [
+     "Une vraie fenêtre : 5,6 mètres de verre avec la cour et la fontaine derrière, de jour comme de nuit",
+     "La banquette, le rebord en pierre et le plafond bas avec sa ligne de lumière suivent maintenant la fenêtre",
+     "Depuis la cour, on voit la salle d’attente éclairée à travers le verre",
+     "Distributeur de tickets, vingt casiers numérotés pour les téléphones et une de vos photos au-dessus de la banquette"
+    ]
+   }
   },
   {
    "code": "a06",
@@ -176,7 +241,15 @@
     "One dark walnut rail that never breaks, twenty metres round one line of light",
     "One blue wall climbs behind the glass; floor numbers you can read across the open well"
    ],
-   "v": "12311847"
+   "v": "12311847",
+   "fr": {
+    "title": "Escalier, bâtiment A",
+    "points": [
+     "Marches en pierre entre des limons en métal sombre, garde-corps en verre du rez-de-chaussée au toit",
+     "Une seule main courante en noyer foncé, sans coupure, sur vingt mètres autour d’une ligne de lumière",
+     "Un mur bleu monte derrière le verre ; les numéros d’étage se lisent à travers le vide central"
+    ]
+   }
   },
   {
    "code": "a02",
@@ -195,7 +268,15 @@
     "A cab in dark walnut with round corners under a lit ceiling",
     "Every button is there and printed: floors with their names, doors, alarm, key, emergency stop"
    ],
-   "v": "12311847"
+   "v": "12311847",
+   "fr": {
+    "title": "Ascenseur, bâtiment A",
+    "points": [
+     "Portes en métal brossé sombre, avec l’étage et la flèche en vert au-dessus et à côté",
+     "Une cabine en noyer foncé aux angles arrondis, sous un plafond lumineux",
+     "Tous les boutons sont là et imprimés : étages avec leurs noms, portes, alarme, clé, arrêt d’urgence"
+    ]
+   }
   },
   {
    "code": "a01",
@@ -218,7 +299,17 @@
     "The first strong-room door of 1949 closes the west end, a planted court lights the east end",
     "Four cases with a cipher machine, a tape recorder and a radio in a suitcase; the last case is still empty"
    ],
-   "v": "12311846"
+   "v": "12311846",
+   "fr": {
+    "title": "Couloir du rez-de-chaussée",
+    "points": [
+     "Soixante-deux mètres qui se lisent comme six pièces : plafonds de 2,70 à 4,36 m, portails profonds et arrondis en pierre et noyer foncé",
+     "Une fine ligne de lumière court au sol et au plafond, s’arrête à chaque porte et tourne vers l’ascenseur",
+     "Votre photo du toit au crépuscule est accrochée au-dessus de la longue banquette bleue, sous son propre éclairage",
+     "La porte de la première chambre forte, de 1949, ferme le côté ouest ; un patio planté éclaire le côté est",
+     "Quatre vitrines avec une machine à chiffrer, un magnétophone et une radio dans une valise ; la dernière est encore vide"
+    ]
+   }
   },
   {
    "code": "a90",
@@ -238,7 +329,16 @@
     "Guard post beside the door",
     "Bollards keep vehicles off the forecourt"
    ],
-   "v": "12311846"
+   "v": "12311846",
+   "fr": {
+    "title": "Entrée principale",
+    "points": [
+     "Portail en pierre avec un cadre bleu marine et un plafond en noyer",
+     "Le logo de l’agence en relief à côté de la porte, éclairé la nuit",
+     "Poste de garde à côté de la porte",
+     "Des bornes empêchent les véhicules d’entrer sur le parvis"
+    ]
+   }
   },
   {
    "code": "a04",
@@ -260,7 +360,17 @@
     "Two work places with their own screens, phones and notes; one seat is empty until four",
     "The way to the visitors' lounge leads round the counter"
    ],
-   "v": "12311845"
+   "v": "12311845",
+   "fr": {
+    "title": "Accueil",
+    "points": [
+     "Un comptoir en marbre gris dans l’axe du hall, devant un mur en noyer éclairé par ses joints",
+     "Les dalles de marbre gris du hall continuent, avec une pierre plus sombre sous le comptoir",
+     "Une partie plus basse, à hauteur de fauteuil roulant, avec le registre des visiteurs et les badges",
+     "Deux postes de travail avec leurs écrans, téléphones et notes ; une place reste vide jusqu’à 16 h",
+     "Le passage vers le salon des visiteurs contourne le comptoir"
+    ]
+   }
   },
   {
    "code": "a18",
@@ -280,7 +390,16 @@
     "The machines hum behind tinted glass, cabled and labelled by hand.",
     "The night shift has its own corner with a kitchen and a card game that never ends."
    ],
-   "v": "12311831"
+   "v": "12311831",
+   "fr": {
+    "title": "Salle de contrôle",
+    "points": [
+     "Un mur courbe de neuf écrans montre le reste du complexe",
+     "Quatre opérateurs partagent un bureau sur deux niveaux, et chaque place ressemble à son occupant",
+     "Les machines tournent derrière un verre teinté, câblées et étiquetées à la main",
+     "L’équipe de nuit a son coin, avec une cuisine et une partie de cartes qui ne finit jamais"
+    ]
+   }
   },
   {
    "code": "a14",
@@ -303,7 +422,16 @@
    "v": "12311831",
    "also": [
     "a16"
-   ]
+   ],
+   "fr": {
+    "title": "Salle de garde et sanitaires",
+    "points": [
+     "Six caméras sur un mur bleu, et l’une d’elles dort depuis mai",
+     "Chaque clé est accrochée à son crochet numéroté, et cinq crochets sont vides",
+     "Sanitaires hommes et femmes en pierre sombre, miroirs rétroéclairés et une cabine large dans chacun",
+     "Quelqu’un garde un panier pour chien sous le bureau du garde"
+    ]
+   }
   },
   {
    "code": "c16",
@@ -324,7 +452,17 @@
     "Porters' desk: an oak arc with stone on top, two screens and the list of the night",
     "Wheelchairs, warm blankets and a wash place within a few steps"
    ],
-   "v": "12311831"
+   "v": "12311831",
+   "fr": {
+    "title": "Hall de transfert",
+    "points": [
+     "Les patients arrivent par la passerelle et sont pris en charge dans un cercle bleu, sous un anneau de lumière",
+     "Une fine ligne de lumière bleue au sol fait le tour du cercle et part vers la passerelle",
+     "Un long espace bleu avec trois places numérotées, deux brancards prêts",
+     "Bureau des brancardiers : un arc en chêne avec un plateau en pierre, deux écrans et la liste de la nuit",
+     "Fauteuils roulants, couvertures chaudes et point d’eau à quelques pas"
+    ]
+   }
   },
   {
    "code": "c15",
@@ -345,7 +483,17 @@
     "One blue square in the middle where lift, theatre and recovery meet, under a floating ring of light",
     "Trolley bay with a made-up stretcher, drip stand and clean linen at hand"
    ],
-   "v": "12311830"
+   "v": "12311830",
+   "fr": {
+    "title": "Couloir principal",
+    "points": [
+     "Assez large pour quatre personnes de front, avec au bout un jardin éclairé et un vrai arbre derrière un verre teinté",
+     "Une fine ligne de lumière bleue au sol mène de l’ascenseur et du jardin jusqu’à la passerelle",
+     "Le laboratoire et le dispatch ont des fenêtres teintées avec des stores fermés entre les vitres",
+     "Une place bleue au centre, où se rejoignent l’ascenseur, le bloc opératoire et la salle de réveil, sous un anneau de lumière suspendu",
+     "Un emplacement avec un brancard prêt, un pied à perfusion et du linge propre"
+    ]
+   }
   },
   {
    "code": "c14",
@@ -366,7 +514,17 @@
     "House directory, floor number and a screen with tonight's rooms",
     "Brushed steel lift doors with a lit floor display"
    ],
-   "v": "12311830"
+   "v": "12311830",
+   "fr": {
+    "title": "Hall médical",
+    "points": [
+     "L’ascenseur, l’escalier et la salle de réveil s’ouvrent sur un même espace lumineux",
+     "La ligne bleue au sol qui mène à la passerelle commence à l’ascenseur",
+     "Un coin en chêne avec un long canapé courbe et une table ronde pour ceux qui attendent",
+     "Tableau des étages, numéro d’étage et un écran avec les salles de la nuit",
+     "Portes d’ascenseur en acier brossé avec affichage lumineux de l’étage"
+    ]
+   }
   },
   {
    "code": "c30",
@@ -386,7 +544,16 @@
     "A tiled mop corner with a mixing station",
     "A mesh store for pallets behind it, lit lower and cooler"
    ],
-   "v": "12311803"
+   "v": "12311803",
+   "fr": {
+    "title": "Réserve médicale",
+    "points": [
+     "Rangées d’étagères numérotées avec une ligne de lumière au-dessus de chaque allée ; chaque boîte, flacon et bord d’étagère a sa propre étiquette",
+     "Un poste de préparation avec balance, imprimante à étiquettes et papier d’emballage",
+     "Un coin ménage carrelé avec une station de dosage",
+     "Derrière, une réserve grillagée pour les palettes, à la lumière plus basse et plus froide"
+    ]
+   }
   },
   {
    "code": "c28",
@@ -406,7 +573,16 @@
     "Autoclave, blanket warmer and glass cupboards built into one steel wall, every pack, bottle and dial labelled",
     "A sterile store behind frosted glass"
    ],
-   "v": "12311803"
+   "v": "12311803",
+   "fr": {
+    "title": "Préparation",
+    "points": [
+     "Une bande bleue courbe au sol et une ligne de lumière au-dessus mènent du couloir aux portes du bloc",
+     "Une table d’instruments prête sous un renfoncement du plafond",
+     "Autoclave, chauffe-couvertures et armoires vitrées intégrés dans un mur en acier ; chaque paquet, flacon et cadran est étiqueté",
+     "Une réserve stérile derrière un verre dépoli"
+    ]
+   }
   },
   {
    "code": "c31",
@@ -428,7 +604,17 @@
     "A window of evening light that never goes dark",
     "The glass cabinet, the soap, the bed keys and every socket are printed and readable up close"
    ],
-   "v": "12311709"
+   "v": "12311709",
+   "fr": {
+    "title": "Salle de réveil",
+    "points": [
+     "Deux lits sous des auvents en bois qui sortent du mur et se replient au-dessus de l’oreiller",
+     "Une vie dans la lumière : des fleurs, des chaussons, des cartes, dont une signée d’une patte. L’autre lit n’a rien",
+     "Bureau de nuit avec les deux pouls à l’écran, face aux lits",
+     "Une fenêtre de lumière du soir qui ne s’éteint jamais",
+     "L’armoire vitrée, le savon, les commandes des lits et chaque prise sont imprimés et lisibles de près"
+    ]
+   }
   },
   {
    "code": "c26",
@@ -449,7 +635,17 @@
     "Night Heron: a bagged floor mat, its dirt in five dishes, and a map with Pier 9 circled",
     "Every bottle, sample box and archive carton carries its own printed label"
    ],
-   "v": "12311654"
+   "v": "12311654",
+   "fr": {
+    "title": "Laboratoire",
+    "points": [
+     "Un long îlot sous un anneau de lumière suspendu, avec un microscope en service au centre",
+     "Ce que voit l’objectif remplit une fenêtre ronde sur le mur bleu",
+     "Une hotte avec un conduit en acier qui traverse vraiment le plafond",
+     "Night Heron : un tapis de sol sous scellé, sa terre dans cinq boîtes de Petri et une carte avec Pier 9 entouré",
+     "Chaque flacon, boîte d’échantillons et carton d’archives a sa propre étiquette imprimée"
+    ]
+   }
   },
   {
    "code": "c27",
@@ -471,8 +667,191 @@
     "Scrub bay behind frosted glass",
     "The official agency logo in relief on the blue wall"
    ],
-   "v": "12311652"
+   "v": "12311652",
+   "fr": {
+    "title": "Bloc opératoire 1",
+    "points": [
+     "Les scialytiques et le bras de distribution pendent d’un vrai plafond technique",
+     "Table d’opération, chariot d’anesthésie, moniteurs et rampe de gaz médicaux",
+     "Boîtes de médicaments, flacons, paquets stériles et prises de gaz, tous imprimés",
+     "Un espace de lavage des mains derrière un verre dépoli",
+     "Le logo officiel de l’agence en relief sur le mur bleu"
+    ]
+   }
   }
  ],
- "updated": "2026-12-31"
+ "updates": [
+  {
+   "at": "2026-12-31T19:34+03:00",
+   "items": [
+    {
+     "code": "a15",
+     "new": true,
+     "en": "A round glass room inside a quiet lounge",
+     "fr": "Une salle ronde en verre dans un salon calme"
+    },
+    {
+     "code": "a17",
+     "new": true,
+     "en": "Two floors of files, with a stair and a gallery",
+     "fr": "Deux niveaux de dossiers, avec escalier et galerie"
+    },
+    {
+     "code": "a08",
+     "en": "A real window to the courtyard",
+     "fr": "Une vraie fenêtre sur la cour"
+    },
+    {
+     "code": "c28b",
+     "en": "The dogs' names can be changed in one file",
+     "fr": "Les noms des chiens se changent dans un seul fichier"
+    },
+    {
+     "code": "a03",
+     "en": "New film",
+     "fr": "Nouvelle vidéo"
+    },
+    {
+     "code": "a05",
+     "en": "New film",
+     "fr": "Nouvelle vidéo"
+    },
+    {
+     "code": "a07",
+     "en": "New film",
+     "fr": "Nouvelle vidéo"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T18:49+03:00",
+   "items": [
+    {
+     "code": "a01",
+     "new": true
+    },
+    {
+     "code": "a06",
+     "new": true
+    },
+    {
+     "code": "a02",
+     "new": true
+    },
+    {
+     "code": "a14",
+     "new": true
+    },
+    {
+     "code": "a18",
+     "new": true
+    },
+    {
+     "code": "c14",
+     "new": true
+    },
+    {
+     "code": "c15",
+     "new": true
+    },
+    {
+     "code": "c16",
+     "new": true
+    },
+    {
+     "code": "c28",
+     "new": true
+    },
+    {
+     "code": "c30",
+     "new": true
+    },
+    {
+     "code": "a03",
+     "en": "New film",
+     "fr": "Nouvelle vidéo"
+    },
+    {
+     "code": "a04",
+     "en": "New film",
+     "fr": "Nouvelle vidéo"
+    },
+    {
+     "code": "a90",
+     "en": "New film",
+     "fr": "Nouvelle vidéo"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T17:11+03:00",
+   "items": [
+    {
+     "code": "a04",
+     "new": true
+    },
+    {
+     "code": "a05",
+     "new": true
+    },
+    {
+     "code": "c31",
+     "new": true
+    },
+    {
+     "code": "a03",
+     "en": "The official logo on the wall and in the floor",
+     "fr": "Le logo officiel au mur et au sol"
+    },
+    {
+     "code": "a90",
+     "en": "The official logo beside the door",
+     "fr": "Le logo officiel à côté de la porte"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T16:55+03:00",
+   "items": [
+    {
+     "code": "c26",
+     "new": true
+    },
+    {
+     "code": "a08",
+     "new": true
+    },
+    {
+     "code": "c28b",
+     "new": true
+    },
+    {
+     "code": "a07",
+     "new": true
+    },
+    {
+     "code": "c27",
+     "en": "New film",
+     "fr": "Nouvelle vidéo"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T14:54+03:00",
+   "items": [
+    {
+     "code": "a03",
+     "new": true
+    },
+    {
+     "code": "a90",
+     "new": true
+    },
+    {
+     "code": "c27",
+     "new": true
+    }
+   ]
+  }
+ ]
 }

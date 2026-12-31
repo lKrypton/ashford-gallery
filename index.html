@@ -9,23 +9,24 @@
 <meta name="theme-color" content="#0b0d10">
 <link rel="icon" href="mark.svg?v=2">
 <link rel="preload" href="fonts/overpass-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="map.css">
+<link rel="stylesheet" href="map.css?v=5">
 </head>
 <body>
-<a class="skip" href="#stage">Skip to the room</a>
-<header><img src="mark.svg?v=2" alt="" width="56" height="56"><p>Special Intelligence Agency</p><p id="updated"></p></header>
+<a class="skip" href="#stage" data-t="skip">Skip to the room</a>
+<header><img src="mark.svg?v=2" alt="" width="56" height="56"><p>Special Intelligence Agency</p><div id="lang" role="group" aria-label="Language" data-label="lang"><button lang="en" aria-label="English">EN</button><button lang="fr" aria-label="Français">FR</button></div></header>
+<section id="news"></section>
 <main>
-<nav id="plan" aria-label="Buildings, floors and rooms">
+<nav id="plan" aria-label="Buildings, floors and rooms" data-label="plan">
   <div class="where"><svg id="site" aria-hidden="true"></svg><div id="buildings"></div></div>
   <div id="floors"></div>
   <svg id="floor" aria-hidden="true"></svg>
-  <ul id="legend"><li class="done">Finished</li><li class="work">In work now</li><li>Not finished yet</li></ul>
+  <ul id="legend"><li class="fresh" data-t="latest">Latest update</li><li class="done" data-t="done">Finished</li><li class="work" data-t="work">In work now</li><li data-t="later">Not finished yet</li></ul>
   <ul id="rooms"></ul>
 </nav>
 <section id="stage" tabindex="-1" aria-live="polite"></section>
-<section id="finished" hidden><h2>Finished rooms</h2><div id="cards"></div></section>
+<section id="finished" hidden><h2 data-t="finished">Finished rooms</h2><div id="cards"></div></section>
 </main>
-<dialog id="photo" aria-label="Photo"><img alt=""><button id="exit" aria-label="Close">&times;</button><button id="back" aria-label="Previous photo">&larr;</button><button id="next" aria-label="Next photo">&rarr;</button></dialog>
-<script src="map.js"></script>
+<dialog id="photo" aria-label="Photo" data-label="photos"><img alt=""><button id="exit" aria-label="Close" data-label="close">&times;</button><button id="back" aria-label="Previous photo" data-label="prev">&larr;</button><button id="next" aria-label="Next photo" data-label="next">&rarr;</button></dialog>
+<script src="map.js?v=5"></script>
 </body>
 </html>
