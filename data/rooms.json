@@ -5,7 +5,6 @@
   "a06",
   "a04",
   "a05",
-  "a08",
   "a14",
   "a16",
   "a18",
@@ -18,6 +17,26 @@
   "c31"
  ],
  "rooms": [
+  {
+   "code": "a08",
+   "title": "Waiting room",
+   "date": "2026-12-31",
+   "film": "films/a08.mp4",
+   "poster": "films/a08.webp",
+   "stills": [
+    "stills/a08-1.webp",
+    "stills/a08-2.webp",
+    "stills/a08-3.webp",
+    "stills/a08-4.webp"
+   ],
+   "points": [
+    "A harbour at blue hour runs along two walls and turns the corner in one curve",
+    "One long built-in bench follows it, under a low white roof with a line of light",
+    "Ticket machine with a printed ticket: 412 is being served, you hold 413",
+    "Twenty numbered phone lockers, a writing shelf with real forms, a wall of old notices"
+   ],
+   "v": "12311650"
+  },
   {
    "code": "c28b",
    "title": "K9",
