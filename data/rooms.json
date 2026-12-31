@@ -1,21 +1,69 @@
 {
- "work": [
-  "a19",
-  "a19b",
-  "a19c",
-  "a19f",
-  "a11",
-  "a12",
-  "a28",
-  "b04",
-  "c18",
-  "c20",
-  "c19",
-  "c21",
-  "c08",
-  "c09"
- ],
+ "work": [],
  "rooms": [
+  {
+   "code": "b15",
+   "title": "Welcome",
+   "date": "2026-12-31",
+   "film": "films/b15.mp4",
+   "poster": "films/b15.webp",
+   "stills": [
+    "stills/b15-1.webp",
+    "stills/b15-2.webp",
+    "stills/b15-3.webp",
+    "stills/b15-4.webp",
+    "stills/b15-5.webp"
+   ],
+   "points": [
+    "A living green wall carries the name of the agency",
+    "The team photo is the first thing you see from the street door",
+    "Guests wait on a round bench under a walnut canopy, beside a tree",
+    "The curved counter watches the entrance and both ways into the building"
+   ],
+   "fr": {
+    "title": "Accueil",
+    "points": [
+     "Un mur végétal porte le nom de l’agence",
+     "La photo de l’équipe est la première chose que l’on voit depuis la porte",
+     "Les visiteurs attendent sur un banc rond, sous un auvent en noyer, près d’un arbre",
+     "Le comptoir courbe surveille l’entrée et les deux accès au bâtiment"
+    ]
+   },
+   "also": [
+    "b14"
+   ],
+   "v": "12312358"
+  },
+  {
+   "code": "b04",
+   "title": "Lower hall",
+   "date": "2026-12-31",
+   "film": "films/b04.mp4",
+   "poster": "films/b04.webp",
+   "stills": [
+    "stills/b04-1.webp",
+    "stills/b04-2.webp",
+    "stills/b04-3.webp",
+    "stills/b04-4.webp",
+    "stills/b04-5.webp"
+   ],
+   "points": [
+    "One line of light winds along the floor and the ceiling, 66 metres from end to end",
+    "A boot wash with a steel grate, hoses and drying pegs, right beside the gear bench",
+    "Two lifts and two stairs under walnut ceilings, with green floor displays",
+    "Seven different places instead of one long tube, each with its own ceiling and colour"
+   ],
+   "fr": {
+    "title": "Couloir du bas",
+    "points": [
+     "Une ligne de lumière serpente au sol et au plafond, sur 66 mètres",
+     "Un lave-bottes avec grille en acier, tuyaux et patères de séchage, juste à côté de l’atelier du matériel",
+     "Deux ascenseurs et deux escaliers sous des plafonds en noyer, avec afficheurs d’étage verts",
+     "Sept lieux différents au lieu d’un long tunnel, chacun avec son plafond et sa couleur"
+    ]
+   },
+   "v": "12312355"
+  },
   {
    "code": "a03",
    "title": "Lobby",
@@ -49,7 +97,276 @@
    "also": [
     "a13"
    ],
-   "v": "12312226"
+   "v": "12312347"
+  },
+  {
+   "code": "c16",
+   "title": "Transfer hall",
+   "date": "2026-12-31",
+   "film": "films/c16.mp4",
+   "poster": "films/c16.webp",
+   "stills": [
+    "stills/c16-1.webp",
+    "stills/c16-2.webp",
+    "stills/c16-3.webp",
+    "stills/c16-4.webp"
+   ],
+   "points": [
+    "Patients arrive over the bridge and are handed over in a blue circle under one ring of light",
+    "A thin line of blue light in the floor runs round the circle and out to the bridge",
+    "Long blue bay with three numbered places, two trolleys ready",
+    "Porters' desk: an oak arc with stone on top, two screens and the list of the night",
+    "Wheelchairs, warm blankets and a wash place within a few steps"
+   ],
+   "fr": {
+    "title": "Hall de transfert",
+    "points": [
+     "Les patients arrivent par la passerelle et sont pris en charge dans un cercle bleu, sous un anneau de lumière",
+     "Une fine ligne de lumière bleue au sol fait le tour du cercle et part vers la passerelle",
+     "Un long espace bleu avec trois places numérotées, deux brancards prêts",
+     "Bureau des brancardiers : un arc en chêne avec un plateau en pierre, deux écrans et la liste de la nuit",
+     "Fauteuils roulants, couvertures chaudes et point d’eau à quelques pas"
+    ]
+   },
+   "v": "12312346"
+  },
+  {
+   "code": "c15",
+   "title": "Main hall",
+   "date": "2026-12-31",
+   "film": "films/c15.mp4",
+   "poster": "films/c15.webp",
+   "stills": [
+    "stills/c15-1.webp",
+    "stills/c15-2.webp",
+    "stills/c15-3.webp",
+    "stills/c15-4.webp"
+   ],
+   "points": [
+    "Wide enough for four people side by side, with a lit garden and a real tree behind tinted glass at the far end",
+    "A thin line of blue light in the floor leads from the lift and from the garden straight to the bridge",
+    "Laboratory and dispatch have tinted windows with shut blinds between the panes",
+    "One blue square in the middle where lift, theatre and recovery meet, under a floating ring of light",
+    "Trolley bay with a made-up stretcher, drip stand and clean linen at hand"
+   ],
+   "fr": {
+    "title": "Couloir principal",
+    "points": [
+     "Assez large pour quatre personnes de front, avec au bout un jardin éclairé et un vrai arbre derrière un verre teinté",
+     "Une fine ligne de lumière bleue au sol mène de l’ascenseur et du jardin jusqu’à la passerelle",
+     "Le laboratoire et le dispatch ont des fenêtres teintées avec des stores fermés entre les vitres",
+     "Une place bleue au centre, où se rejoignent l’ascenseur, le bloc opératoire et la salle de réveil, sous un anneau de lumière suspendu",
+     "Un emplacement avec un brancard prêt, un pied à perfusion et du linge propre"
+    ]
+   },
+   "v": "12312345"
+  },
+  {
+   "code": "c14",
+   "title": "Medical hall",
+   "date": "2026-12-31",
+   "film": "films/c14.mp4",
+   "poster": "films/c14.webp",
+   "stills": [
+    "stills/c14-1.webp",
+    "stills/c14-2.webp",
+    "stills/c14-3.webp",
+    "stills/c14-4.webp"
+   ],
+   "points": [
+    "Lift, stair and recovery open onto one bright square",
+    "The blue light in the floor that leads to the bridge starts at the lift",
+    "Oak corner with a long curved sofa and a round table for the people who wait",
+    "House directory, floor number and a screen with tonight's rooms",
+    "Brushed steel lift doors with a lit floor display"
+   ],
+   "fr": {
+    "title": "Hall médical",
+    "points": [
+     "L’ascenseur, l’escalier et la salle de réveil s’ouvrent sur un même espace lumineux",
+     "La ligne bleue au sol qui mène à la passerelle commence à l’ascenseur",
+     "Un coin en chêne avec un long canapé courbe et une table ronde pour ceux qui attendent",
+     "Tableau des étages, numéro d’étage et un écran avec les salles de la nuit",
+     "Portes d’ascenseur en acier brossé avec affichage lumineux de l’étage"
+    ]
+   },
+   "v": "12312345"
+  },
+  {
+   "code": "c21",
+   "title": "Identification",
+   "date": "2026-12-31",
+   "film": "films/c21.mp4",
+   "poster": "films/c21.webp",
+   "stills": [
+    "stills/c21-1.webp",
+    "stills/c21-2.webp",
+    "stills/c21-3.webp",
+    "stills/c21-4.webp",
+    "stills/c21-5.webp",
+    "stills/c21-6.webp",
+    "stills/c21-7.webp",
+    "stills/c21-8.webp"
+   ],
+   "points": [
+    "One blue line in the floor leads from the cells through the staff ways, into both rooms and out again",
+    "A line-up for five people: numbers, height lines, worn foot marks and a hard even light",
+    "Behind the dark glass a quiet corner for the witness, with a voice-changing microphone and a paper with five empty boxes",
+    "Five stops in the second room: property, fingers and eyes, weight and height, photo, visitor card",
+    "The shoe that is missing in one of the cells lies here on a shelf, not claimed"
+   ],
+   "fr": {
+    "title": "Identification",
+    "points": [
+     "Une seule ligne bleue au sol mène des cellules aux couloirs du personnel, traverse les deux salles et ressort",
+     "Une parade d'identification pour cinq personnes : numéros, lignes de taille, marques de pas usées et une lumière dure et régulière",
+     "Derrière la vitre sombre, un coin calme pour le témoin, avec un micro qui modifie la voix et une feuille avec cinq cases vides",
+     "Cinq étapes dans la deuxième salle : effets personnels, empreintes et iris, poids et taille, photo, badge visiteur",
+     "La chaussure qui manque dans une des cellules est posée ici sur une étagère, non réclamée"
+    ]
+   },
+   "also": [
+    "c19",
+    "c08",
+    "c09"
+   ],
+   "v": "12312344"
+  },
+  {
+   "code": "a28",
+   "title": "Director's office",
+   "date": "2026-12-31",
+   "film": "films/a28.mp4",
+   "poster": "films/a28.webp",
+   "stills": [
+    "stills/a28-1.webp",
+    "stills/a28-2.webp",
+    "stills/a28-3.webp",
+    "stills/a28-4.webp",
+    "stills/a28-5.webp"
+   ],
+   "points": [
+    "The bronze seal hangs on a slab of dark marble that stands free in front of a panorama window, and daylight comes round both sides of it",
+    "The corner desk is dark walnut and navy leather, and the papers on it can be read: a speech, the winter hours, a drawing from Class 4b",
+    "Eight metres of books go up to the ceiling, with a ladder on a steel rail",
+    "Behind the marble is a narrow bench where the Director builds a model boat, with the window at his back",
+    "One cushion of the blue leather wall is a door to his own wardrobe and washroom"
+   ],
+   "fr": {
+    "title": "Bureau du Directeur",
+    "points": [
+     "Le sceau en bronze est posé sur une dalle de marbre sombre, dressée devant une fenêtre panoramique, et la lumière du jour passe des deux côtés",
+     "Le bureau d’angle est en noyer foncé et cuir bleu marine, et les papiers posés dessus se lisent : un discours, les horaires d’hiver, un dessin de la classe 4b",
+     "Huit mètres de livres montent jusqu’au plafond, avec une échelle sur un rail d’acier",
+     "Derrière le marbre se cache un petit établi où le Directeur construit un voilier miniature, dos à la fenêtre",
+     "Un des coussins du mur en cuir bleu est une porte vers son dressing et sa salle d’eau"
+    ]
+   },
+   "v": "12312344"
+  },
+  {
+   "code": "a11",
+   "title": "First floor hall and bridge to B",
+   "date": "2026-12-31",
+   "film": "films/a11.mp4",
+   "poster": "films/a11.webp",
+   "stills": [
+    "stills/a11-1.webp",
+    "stills/a11-2.webp",
+    "stills/a11-3.webp",
+    "stills/a11-4.webp",
+    "stills/a11-5.webp"
+   ],
+   "points": [
+    "One long walnut wall, and a ceiling that rises from its top edge in a single curve",
+    "San Andreas carved in walnut, every hill in its true place, with a pin where you stand",
+    "The light line runs through floor and ceiling, bends round the seal of the lobby and leads to the lift and to the bridge",
+    "House post beside the bridge: a pigeonhole with number and name for each of the 83 rooms"
+   ],
+   "fr": {
+    "title": "Couloir du 1er étage et passerelle vers B",
+    "points": [
+     "Un long mur en noyer, et un plafond qui part de son bord supérieur en une seule courbe",
+     "San Andreas sculpté dans le noyer, chaque colline à sa vraie place, avec une épingle là où vous êtes",
+     "La ligne de lumière traverse le sol et le plafond, contourne le sceau de l’accueil et mène à l’ascenseur et à la passerelle",
+     "Le courrier de la maison près de la passerelle : un casier avec numéro et nom pour chacune des 83 pièces"
+    ]
+   },
+   "also": [
+    "a12"
+   ],
+   "v": "12312330"
+  },
+  {
+   "code": "c20",
+   "title": "Interrogation 1 and 2",
+   "date": "2026-12-31",
+   "film": "films/c20.mp4",
+   "poster": "films/c20.webp",
+   "stills": [
+    "stills/c20-1.webp",
+    "stills/c20-2.webp",
+    "stills/c20-3.webp",
+    "stills/c20-4.webp",
+    "stills/c20-5.webp",
+    "stills/c20-6.webp"
+   ],
+   "points": [
+    "Two rooms that work in opposite ways: one waits you out, the other makes you talk",
+    "Interrogation 1: a steel table fixed to the floor with a ring for the cuffs, a microphone set into the top, one hard lamp, and a clock only the officers can see",
+    "Interrogation 2: soft chairs, a carpet, a warm lamp, a real cup of coffee and a box of tissues, with three microphones you will not find",
+    "One-way glass in both: from the room a dull mirror, from the dark place behind it you see everything",
+    "Behind each glass a watching place with two screens, a recorder with a lit counter, a headset and a handwritten log of the night"
+   ],
+   "fr": {
+    "title": "Salles d’interrogatoire 1 et 2",
+    "points": [
+     "Deux salles qui font le contraire l’une de l’autre : la première attend, la seconde fait parler",
+     "Interrogatoire 1 : une table en acier fixée au sol avec un anneau pour les menottes, un micro dans le plateau, une seule lampe dure et une horloge que seuls les agents voient",
+     "Interrogatoire 2 : fauteuils confortables, tapis, lampe chaude, vraie tasse de café et mouchoirs, avec trois micros introuvables",
+     "Une vitre sans tain dans les deux : côté salle un miroir terne, côté observation on voit tout",
+     "Derrière chaque vitre, un poste d’observation avec deux écrans, un enregistreur au compteur allumé, un casque et le journal de la nuit écrit à la main"
+    ]
+   },
+   "also": [
+    "c18"
+   ],
+   "v": "12312329"
+  },
+  {
+   "code": "a19",
+   "title": "Supervisors 3, 4 and 5",
+   "date": "2026-12-31",
+   "film": "films/a19.mp4",
+   "poster": "films/a19.webp",
+   "stills": [
+    "stills/a19-1.webp",
+    "stills/a19-2.webp",
+    "stills/a19-3.webp",
+    "stills/a19-4.webp",
+    "stills/a19-5.webp"
+   ],
+   "points": [
+    "Three offices behind double glass in dark aluminium, with blinds between the panes and a small waiting place in front",
+    "Supervisor 3 grows things, with a planted trough under the window, a wall of seed packets and a potting table",
+    "Supervisor 4 is much too tidy, the chairs and the things on the desk have their outlines and one of twelve pictures hangs crooked",
+    "Supervisor 5 mends clocks, and no two clocks in the room show the same time"
+   ],
+   "fr": {
+    "title": "Superviseurs 3, 4 et 5",
+    "points": [
+     "Trois bureaux derrière un double vitrage en aluminium foncé, avec des stores entre les vitres et un petit espace d’attente devant",
+     "Le superviseur 3 fait pousser des plantes, avec une jardinière sous la fenêtre, un mur de sachets de graines et une table de rempotage",
+     "Le superviseur 4 est beaucoup trop ordonné, les chaises et les objets du bureau ont leur contour et un des douze tableaux est accroché de travers",
+     "Le superviseur 5 répare des horloges, et aucune horloge de la pièce ne donne la même heure que les autres"
+    ]
+   },
+   "also": [
+    "a19b",
+    "a19c",
+    "a19f"
+   ],
+   "v": "12312327"
   },
   {
    "code": "a01",
@@ -152,132 +469,6 @@
     ]
    },
    "v": "12312050"
-  },
-  {
-   "code": "c16",
-   "title": "Transfer hall",
-   "date": "2026-12-31",
-   "film": "films/c16.mp4",
-   "poster": "films/c16.webp",
-   "stills": [
-    "stills/c16-1.webp",
-    "stills/c16-2.webp",
-    "stills/c16-3.webp",
-    "stills/c16-4.webp"
-   ],
-   "points": [
-    "Patients arrive over the bridge and are handed over in a blue circle under one ring of light",
-    "A thin line of blue light in the floor runs round the circle and out to the bridge",
-    "Long blue bay with three numbered places, two trolleys ready",
-    "Porters' desk: an oak arc with stone on top, two screens and the list of the night",
-    "Wheelchairs, warm blankets and a wash place within a few steps"
-   ],
-   "fr": {
-    "title": "Hall de transfert",
-    "points": [
-     "Les patients arrivent par la passerelle et sont pris en charge dans un cercle bleu, sous un anneau de lumière",
-     "Une fine ligne de lumière bleue au sol fait le tour du cercle et part vers la passerelle",
-     "Un long espace bleu avec trois places numérotées, deux brancards prêts",
-     "Bureau des brancardiers : un arc en chêne avec un plateau en pierre, deux écrans et la liste de la nuit",
-     "Fauteuils roulants, couvertures chaudes et point d’eau à quelques pas"
-    ]
-   },
-   "v": "12312049"
-  },
-  {
-   "code": "c15",
-   "title": "Main hall",
-   "date": "2026-12-31",
-   "film": "films/c15.mp4",
-   "poster": "films/c15.webp",
-   "stills": [
-    "stills/c15-1.webp",
-    "stills/c15-2.webp",
-    "stills/c15-3.webp",
-    "stills/c15-4.webp"
-   ],
-   "points": [
-    "Wide enough for four people side by side, with a lit garden and a real tree behind tinted glass at the far end",
-    "A thin line of blue light in the floor leads from the lift and from the garden straight to the bridge",
-    "Laboratory and dispatch have tinted windows with shut blinds between the panes",
-    "One blue square in the middle where lift, theatre and recovery meet, under a floating ring of light",
-    "Trolley bay with a made-up stretcher, drip stand and clean linen at hand"
-   ],
-   "fr": {
-    "title": "Couloir principal",
-    "points": [
-     "Assez large pour quatre personnes de front, avec au bout un jardin éclairé et un vrai arbre derrière un verre teinté",
-     "Une fine ligne de lumière bleue au sol mène de l’ascenseur et du jardin jusqu’à la passerelle",
-     "Le laboratoire et le dispatch ont des fenêtres teintées avec des stores fermés entre les vitres",
-     "Une place bleue au centre, où se rejoignent l’ascenseur, le bloc opératoire et la salle de réveil, sous un anneau de lumière suspendu",
-     "Un emplacement avec un brancard prêt, un pied à perfusion et du linge propre"
-    ]
-   },
-   "v": "12312049"
-  },
-  {
-   "code": "c14",
-   "title": "Medical hall",
-   "date": "2026-12-31",
-   "film": "films/c14.mp4",
-   "poster": "films/c14.webp",
-   "stills": [
-    "stills/c14-1.webp",
-    "stills/c14-2.webp",
-    "stills/c14-3.webp",
-    "stills/c14-4.webp"
-   ],
-   "points": [
-    "Lift, stair and recovery open onto one bright square",
-    "The blue light in the floor that leads to the bridge starts at the lift",
-    "Oak corner with a long curved sofa and a round table for the people who wait",
-    "House directory, floor number and a screen with tonight's rooms",
-    "Brushed steel lift doors with a lit floor display"
-   ],
-   "fr": {
-    "title": "Hall médical",
-    "points": [
-     "L’ascenseur, l’escalier et la salle de réveil s’ouvrent sur un même espace lumineux",
-     "La ligne bleue au sol qui mène à la passerelle commence à l’ascenseur",
-     "Un coin en chêne avec un long canapé courbe et une table ronde pour ceux qui attendent",
-     "Tableau des étages, numéro d’étage et un écran avec les salles de la nuit",
-     "Portes d’ascenseur en acier brossé avec affichage lumineux de l’étage"
-    ]
-   },
-   "v": "12312048"
-  },
-  {
-   "code": "b15",
-   "title": "Welcome",
-   "date": "2026-12-31",
-   "film": "films/b15.mp4",
-   "poster": "films/b15.webp",
-   "stills": [
-    "stills/b15-1.webp",
-    "stills/b15-2.webp",
-    "stills/b15-3.webp",
-    "stills/b15-4.webp",
-    "stills/b15-5.webp"
-   ],
-   "points": [
-    "A living green wall carries the name of the agency",
-    "The team photo is the first thing you see from the street door",
-    "Guests wait on a round bench under a walnut canopy, beside a tree",
-    "The curved counter watches the entrance and both ways into the building"
-   ],
-   "fr": {
-    "title": "Accueil",
-    "points": [
-     "Un mur végétal porte le nom de l’agence",
-     "La photo de l’équipe est la première chose que l’on voit depuis la porte",
-     "Les visiteurs attendent sur un banc rond, sous un auvent en noyer, près d’un arbre",
-     "Le comptoir courbe surveille l’entrée et les deux accès au bâtiment"
-    ]
-   },
-   "also": [
-    "b14"
-   ],
-   "v": "12312048"
   },
   {
    "code": "a22",
@@ -924,6 +1115,72 @@
   }
  ],
  "updates": [
+  {
+   "at": "2027-01-01T00:00+03:00",
+   "items": [
+    {
+     "code": "b04",
+     "new": true,
+     "en": "Boots, gear bags and trolleys have left their marks on the walls, from the boot wash to the armoury",
+     "fr": "Bottes, sacs et chariots ont laissé leurs traces sur les murs, du lave-bottes à l’armurerie"
+    },
+    {
+     "code": "c21",
+     "new": true,
+     "en": "The line-up, the photo room and the staff ways",
+     "fr": "La parade d'identification, la salle photo et les couloirs du personnel"
+    },
+    {
+     "code": "a28",
+     "new": true,
+     "en": "The office of Trent Ashford, Director",
+     "fr": "Le bureau de Trent Ashford, Directeur"
+    },
+    {
+     "code": "a11",
+     "new": true,
+     "en": "The first floor hall with the head of the bridge to B",
+     "fr": "Le couloir du 1er étage avec le départ de la passerelle vers B"
+    },
+    {
+     "code": "c20",
+     "new": true,
+     "en": "Interrogation 1 and 2, each with a watching place behind one-way glass",
+     "fr": "Interrogatoire 1 et 2, chacun avec un poste d’observation derrière une vitre sans tain"
+    },
+    {
+     "code": "a19",
+     "new": true,
+     "en": "Supervisors 3, 4 and 5, three offices for three very different people",
+     "fr": "Superviseurs 3, 4 et 5, trois bureaux pour trois personnes très différentes"
+    },
+    {
+     "code": "b15",
+     "en": "The plain walls show daily use: bag lines by the doors, hand marks by the phone, an older notice taken down",
+     "fr": "Les murs clairs montrent un usage quotidien : traces de sacs près des portes, marques de mains près du téléphone, un ancien avis retiré"
+    },
+    {
+     "code": "a03",
+     "en": "New film",
+     "fr": "Nouvelle vidéo"
+    },
+    {
+     "code": "c16",
+     "en": "A steel rail behind the wheelchairs, trolley scrapes in the bay and wheel turns around the Handover ring",
+     "fr": "Une lisse en acier derrière les fauteuils roulants, des traces de brancards et de roues autour du cercle de transmission"
+    },
+    {
+     "code": "c15",
+     "en": "Fine trolley lines, worn handrails, wall joints and a framed notice on the long walls, and complete door frames",
+     "fr": "De fines traces de brancards, des mains courantes patinées, des joints et un avis encadré sur les longs murs, et des cadres de porte complets"
+    },
+    {
+     "code": "c14",
+     "en": "The walls beside the lift now show their use: trolley lines, hand marks, steel corner guards",
+     "fr": "Les murs près de l’ascenseur portent maintenant des traces d’usage : passages de brancards, marques de mains, protections d’angle en acier"
+    }
+   ]
+  },
   {
    "at": "2026-12-31T22:27+03:00",
    "items": [
