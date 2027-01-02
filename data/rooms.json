@@ -1,20 +1,292 @@
 {
  "work": [
-  "a26",
-  "b16",
-  "b17",
-  "b18",
   "b19",
-  "br1",
-  "br2",
-  "br3",
-  "br4",
-  "br5",
-  "br6",
-  "br7",
-  "br8"
+  "b20",
+  "b21"
  ],
  "rooms": [
+  {
+   "code": "b16",
+   "title": "Lockers and showers",
+   "date": "2027-01-02",
+   "film": "films/b16.mp4",
+   "poster": "films/b16.webp",
+   "stills": [
+    "stills/b16-1.webp",
+    "stills/b16-2.webp",
+    "stills/b16-3.webp",
+    "stills/b16-4.webp",
+    "stills/b16-5.webp",
+    "stills/b16-6.webp",
+    "stills/b16-7.webp"
+   ],
+   "points": [
+    "Eight open places stand in a horseshoe, and the same eight numbers lie in the floor: the squad is counted before it leaves",
+    "Matt grey steel lockers of several kinds, with hanging benches of solid walnut between them",
+    "Three lockers stand open: one person is on the way out, one has just come back, one is on leave",
+    "Five showers in dark tile between blades of concrete, with one long line of warm light behind them",
+    "Basins under lit mirrors, and separate WC for men and women with closed cabins"
+   ],
+   "fr": {
+    "title": "Vestiaires et douches",
+    "points": [
+     "Huit places ouvertes forment un fer à cheval, et les mêmes huit numéros sont dans le sol : on compte l’équipe avant le départ",
+     "Des casiers en acier gris mat de plusieurs types, avec des bancs suspendus en noyer massif",
+     "Trois casiers sont ouverts : une personne part, une autre vient de rentrer, la troisième est en congé",
+     "Cinq douches en carrelage sombre entre des parois de béton, avec une longue ligne de lumière chaude derrière",
+     "Des lavabos sous des miroirs éclairés, et des WC séparés hommes et femmes avec cabines fermées"
+    ]
+   },
+   "also": [
+    "b17"
+   ],
+   "v": "01021624"
+  },
+  {
+   "code": "a24",
+   "title": "Directors' floor: the hall, the foyer and the directors' office",
+   "date": "2027-01-02",
+   "film": "films/a24.mp4",
+   "poster": "films/a24.webp",
+   "stills": [
+    "stills/a24-1.webp",
+    "stills/a24-2.webp",
+    "stills/a24-3.webp",
+    "stills/a24-4.webp",
+    "stills/a24-5.webp",
+    "stills/a24-6.webp",
+    "stills/a24-7.webp",
+    "stills/a24-8.webp"
+   ],
+   "points": [
+    "Step out of the lift and you stand on your seal, inlaid in stone and bronze. Straight ahead hangs one lit picture: a night heron",
+    "One thread of light runs through floor and ceiling and opens three times like an eye: round the meeting table, round the seal, round the directors' gallery",
+    "The gallery wall waits for the portraits of the three directors. Until they arrive it is a finished wall, not three empty frames",
+    "In the office the weeks of the three directors hang side by side. Look at Thursday, four o'clock",
+    "A glass meeting room for six, a table where everything waits that needs a signature, and the post and copies round the corner"
+   ],
+   "fr": {
+    "title": "Étage de la direction : le hall, le foyer et le secrétariat",
+    "points": [
+     "En sortant de l’ascenseur, on se tient sur votre sceau, incrusté de pierre et de bronze. Droit devant, un seul tableau éclairé : un bihoreau gris",
+     "Un fil de lumière traverse le sol et le plafond et s’ouvre trois fois comme un œil : autour de la table de réunion, autour du sceau, autour de la galerie des directeurs",
+     "Le mur de la galerie attend les portraits des trois directeurs. D’ici là, c’est un mur fini, et non trois cadres vides",
+     "Au secrétariat, les semaines des trois directeurs sont accrochées côte à côte. Regardez le jeudi, à seize heures",
+     "Une salle de réunion vitrée pour six, une table où attend tout ce qui doit être signé, et le courrier et les copies juste à côté"
+    ]
+   },
+   "also": [
+    "a27",
+    "a27b"
+   ],
+   "v": "01021622"
+  },
+  {
+   "code": "b18",
+   "title": "Press room",
+   "date": "2027-01-02",
+   "film": "films/b18.mp4",
+   "poster": "films/b18.webp",
+   "stills": [
+    "stills/b18-1.webp",
+    "stills/b18-2.webp",
+    "stills/b18-3.webp",
+    "stills/b18-4.webp",
+    "stills/b18-5.webp"
+   ],
+   "points": [
+    "A low stage, twelve chairs, three cameras on tripods and a lectern full of microphones",
+    "The backdrop is one picture in its own file: change it in two minutes, a short text beside it says how",
+    "A glass corner to the yard: from outside you see the lectern in front of the SIA backdrop",
+    "Sound desk with a plug box for every station, cables taped to the floor, a clock only the speaker sees"
+   ],
+   "fr": {
+    "title": "Salle de presse",
+    "points": [
+     "Une estrade basse, douze chaises, trois caméras sur trépied et un pupitre couvert de micros",
+     "Le fond est une seule image dans son propre fichier : il se change en deux minutes, un petit texte explique comment",
+     "Un angle vitré sur la cour : de l’extérieur, on voit le pupitre devant le fond SIA",
+     "Une table de mixage avec des prises pour chaque chaîne, des câbles collés au sol, une horloge que seul l’orateur voit"
+    ]
+   },
+   "v": "01021611"
+  },
+  {
+   "code": "br3",
+   "title": "Roof terrace",
+   "date": "2027-01-02",
+   "film": "films/br3.mp4",
+   "poster": "films/br3.webp",
+   "stills": [
+    "stills/br3-1.webp",
+    "stills/br3-2.webp",
+    "stills/br3-3.webp",
+    "stills/br3-4.webp",
+    "stills/br3-5.webp",
+    "stills/br3-6.webp",
+    "stills/br3-7.webp",
+    "stills/br3-8.webp"
+   ],
+   "points": [
+    "Two gas fire pits with deep sofas for sixteen on a dark ipe deck",
+    "A pergola with half open slats, string lights and the lit agency seal behind it",
+    "Pool table with cues, chalk and a score slate, table football beside it",
+    "Hot tub with steps, towels and loungers, lit blue from inside",
+    "Two stairs and two lifts come up here, every door has its sign"
+   ],
+   "fr": {
+    "title": "Toit-terrasse",
+    "points": [
+     "Deux foyers à gaz et de grands canapés pour seize personnes sur un sol en bois sombre",
+     "Une pergola à lames entrouvertes, des guirlandes lumineuses et le sceau éclairé de l’agence",
+     "Un billard avec ses queues, sa craie et son ardoise, et un baby-foot juste à côté",
+     "Un bain à remous avec marches, serviettes et transats, éclairé en bleu de l’intérieur",
+     "Deux escaliers et deux ascenseurs arrivent ici, chaque porte a son panneau"
+    ]
+   },
+   "also": [
+    "br1",
+    "br2",
+    "br4",
+    "br5",
+    "br6",
+    "br7",
+    "br8"
+   ],
+   "v": "01021610"
+  },
+  {
+   "code": "a26",
+   "title": "Chief of Staff",
+   "date": "2027-01-02",
+   "film": "films/a26.mp4",
+   "poster": "films/a26.webp",
+   "stills": [
+    "stills/a26-1.webp",
+    "stills/a26-2.webp",
+    "stills/a26-3.webp",
+    "stills/a26-4.webp",
+    "stills/a26-5.webp",
+    "stills/a26-6.webp",
+    "stills/a26-7.webp",
+    "stills/a26-8.webp"
+   ],
+   "points": [
+    "He works standing up, with his boots under the desk, and looks through the glass over the briefing table straight at the world map",
+    "The map is lit from behind, the land lies on it in relief, and the rings show flying hours from Los Santos",
+    "The briefing table has two touch screens, and black spots on two rails can be turned at whatever is being talked about",
+    "Between the two sea windows hangs a large sun dial: measure the shadow in a photograph, set the two arms, read the hour it was taken",
+    "Sixteen wall safes, five armoured cabinets and a counter stand behind their own glass door"
+   ],
+   "fr": {
+    "title": "Chef de cabinet",
+    "points": [
+     "Il travaille debout, ses bottes sous le bureau, et regarde à travers la vitre, par-dessus la table de briefing, droit vers la carte du monde",
+     "La carte est éclairée par l’arrière, les terres y sont posées en relief, et les cercles indiquent les heures de vol depuis Los Santos",
+     "La table de briefing a deux écrans tactiles, et les spots noirs sur deux rails s’orientent vers ce dont on parle",
+     "Entre les deux fenêtres côté mer, un grand cadran solaire : on mesure l’ombre sur une photo, on règle les deux bras et on lit l’heure de la prise de vue",
+     "Seize coffres muraux, cinq armoires blindées et un comptoir se trouvent derrière leur propre porte vitrée"
+    ]
+   },
+   "v": "01021529"
+  },
+  {
+   "code": "b15",
+   "title": "Welcome",
+   "date": "2027-01-02",
+   "film": "films/b15.mp4",
+   "poster": "films/b15.webp",
+   "stills": [
+    "stills/b15-1.webp",
+    "stills/b15-2.webp",
+    "stills/b15-3.webp",
+    "stills/b15-4.webp",
+    "stills/b15-5.webp"
+   ],
+   "points": [
+    "A living green wall carries the name of the agency",
+    "The team photo is the first thing you see from the street door",
+    "Guests wait on a round bench under a walnut canopy, beside a tree",
+    "The curved counter watches the entrance and both ways into the building"
+   ],
+   "fr": {
+    "title": "Accueil",
+    "points": [
+     "Un mur végétal porte le nom de l’agence",
+     "La photo de l’équipe est la première chose que l’on voit depuis la porte",
+     "Les visiteurs attendent sur un banc rond, sous un auvent en noyer, près d’un arbre",
+     "Le comptoir courbe surveille l’entrée et les deux accès au bâtiment"
+    ]
+   },
+   "also": [
+    "b14"
+   ],
+   "v": "01021528"
+  },
+  {
+   "code": "a18",
+   "title": "Control room",
+   "date": "2027-01-02",
+   "film": "films/a18.mp4",
+   "poster": "films/a18.webp",
+   "stills": [
+    "stills/a18-1.webp",
+    "stills/a18-2.webp",
+    "stills/a18-3.webp",
+    "stills/a18-4.webp"
+   ],
+   "points": [
+    "A curved wall of nine pictures shows the rest of the complex.",
+    "Four operators share a two-step desk, and each place looks like its owner.",
+    "The machines hum behind tinted glass, cabled and labelled by hand.",
+    "The night shift has its own corner with a kitchen and a card game that never ends."
+   ],
+   "fr": {
+    "title": "Salle de contrôle",
+    "points": [
+     "Un mur courbe de neuf écrans montre le reste du complexe",
+     "Quatre opérateurs partagent un bureau sur deux niveaux, et chaque place ressemble à son occupant",
+     "Les machines tournent derrière un verre teinté, câblées et étiquetées à la main",
+     "L’équipe de nuit a son coin, avec une cuisine et une partie de cartes qui ne finit jamais"
+    ]
+   },
+   "also": [
+    "a18b"
+   ],
+   "v": "01021528"
+  },
+  {
+   "code": "c31",
+   "title": "Recovery",
+   "date": "2027-01-02",
+   "film": "films/c31.mp4",
+   "poster": "films/c31.webp",
+   "stills": [
+    "stills/c31-1.webp",
+    "stills/c31-2.webp",
+    "stills/c31-3.webp",
+    "stills/c31-4.webp",
+    "stills/c31-5.webp"
+   ],
+   "points": [
+    "Two beds under wooden canopies that rise out of the wall and fold over the pillow",
+    "One life in the light: flowers, slippers, cards, one of them signed with a paw. The other bed has nothing",
+    "Night desk with both pulses on its screen, facing the beds",
+    "A window of evening light that never goes dark",
+    "The glass cabinet, the soap, the bed keys and every socket are printed and readable up close"
+   ],
+   "fr": {
+    "title": "Salle de réveil",
+    "points": [
+     "Deux lits sous des auvents en bois qui sortent du mur et se replient au-dessus de l’oreiller",
+     "Une vie dans la lumière : des fleurs, des chaussons, des cartes, dont une signée d’une patte. L’autre lit n’a rien",
+     "Bureau de nuit avec les deux pouls à l’écran, face aux lits",
+     "Une fenêtre de lumière du soir qui ne s’éteint jamais",
+     "L’armoire vitrée, le savon, les commandes des lits et chaque prise sont imprimés et lisibles de près"
+    ]
+   },
+   "v": "01021511"
+  },
   {
    "code": "a19",
    "title": "Supervisors 3, 4 and 5",
@@ -487,39 +759,6 @@
    "v": "01021339"
   },
   {
-   "code": "b15",
-   "title": "Welcome",
-   "date": "2026-12-31",
-   "film": "films/b15.mp4",
-   "poster": "films/b15.webp",
-   "stills": [
-    "stills/b15-1.webp",
-    "stills/b15-2.webp",
-    "stills/b15-3.webp",
-    "stills/b15-4.webp",
-    "stills/b15-5.webp"
-   ],
-   "points": [
-    "A living green wall carries the name of the agency",
-    "The team photo is the first thing you see from the street door",
-    "Guests wait on a round bench under a walnut canopy, beside a tree",
-    "The curved counter watches the entrance and both ways into the building"
-   ],
-   "fr": {
-    "title": "Accueil",
-    "points": [
-     "Un mur végétal porte le nom de l’agence",
-     "La photo de l’équipe est la première chose que l’on voit depuis la porte",
-     "Les visiteurs attendent sur un banc rond, sous un auvent en noyer, près d’un arbre",
-     "Le comptoir courbe surveille l’entrée et les deux accès au bâtiment"
-    ]
-   },
-   "also": [
-    "b14"
-   ],
-   "v": "12312358"
-  },
-  {
    "code": "b04",
    "title": "Lower hall",
    "date": "2026-12-31",
@@ -984,38 +1223,6 @@
    }
   },
   {
-   "code": "a18",
-   "title": "Control room",
-   "date": "2026-12-31",
-   "film": "films/a18.mp4",
-   "poster": "films/a18.webp",
-   "stills": [
-    "stills/a18-1.webp",
-    "stills/a18-2.webp",
-    "stills/a18-3.webp",
-    "stills/a18-4.webp"
-   ],
-   "points": [
-    "A curved wall of nine pictures shows the rest of the complex",
-    "Four operators share a two-step desk, and each place looks like its owner",
-    "The machines hum behind tinted glass, cabled and labelled by hand",
-    "The night shift has its own corner with a kitchen and a card game that never ends"
-   ],
-   "v": "12311831",
-   "fr": {
-    "title": "Salle de contrôle",
-    "points": [
-     "Un mur courbe de neuf écrans montre le reste du complexe",
-     "Quatre opérateurs partagent un bureau sur deux niveaux, et chaque place ressemble à son occupant",
-     "Les machines tournent derrière un verre teinté, câblées et étiquetées à la main",
-     "L’équipe de nuit a son coin, avec une cuisine et une partie de cartes qui ne finit jamais"
-    ]
-   },
-   "also": [
-    "a18b"
-   ]
-  },
-  {
    "code": "a14",
    "title": "Guard room and washrooms",
    "date": "2026-12-31",
@@ -1108,38 +1315,6 @@
    }
   },
   {
-   "code": "c31",
-   "title": "Recovery",
-   "date": "2026-12-31",
-   "film": "films/c31.mp4",
-   "poster": "films/c31.webp",
-   "stills": [
-    "stills/c31-1.webp",
-    "stills/c31-2.webp",
-    "stills/c31-3.webp",
-    "stills/c31-4.webp",
-    "stills/c31-5.webp"
-   ],
-   "points": [
-    "Two beds under wooden canopies that rise out of the wall and fold over the pillow",
-    "One life in the light: flowers, slippers, cards, one of them signed with a paw. The other bed has nothing",
-    "Night desk with both pulses on its screen, facing the beds",
-    "A window of evening light that never goes dark",
-    "The glass cabinet, the soap, the bed keys and every socket are printed and readable up close"
-   ],
-   "v": "12311709",
-   "fr": {
-    "title": "Salle de réveil",
-    "points": [
-     "Deux lits sous des auvents en bois qui sortent du mur et se replient au-dessus de l’oreiller",
-     "Une vie dans la lumière : des fleurs, des chaussons, des cartes, dont une signée d’une patte. L’autre lit n’a rien",
-     "Bureau de nuit avec les deux pouls à l’écran, face aux lits",
-     "Une fenêtre de lumière du soir qui ne s’éteint jamais",
-     "L’armoire vitrée, le savon, les commandes des lits et chaque prise sont imprimés et lisibles de près"
-    ]
-   }
-  },
-  {
    "code": "c26",
    "title": "Laboratory",
    "date": "2026-12-31",
@@ -1204,6 +1379,56 @@
   }
  ],
  "updates": [
+  {
+   "at": "2027-01-02T16:25+03:00",
+   "items": [
+    {
+     "code": "b16",
+     "new": true,
+     "en": "New: the locker room with its horseshoe of eight places, and the washroom with five showers.",
+     "fr": "Nouveau : les vestiaires avec leur fer à cheval de huit places, et la salle d’eau avec cinq douches."
+    },
+    {
+     "code": "a24",
+     "new": true,
+     "en": "New: the directors' floor, with your seal in front of the lift, the gallery for the three portraits, the foyer and the directors' office.",
+     "fr": "Nouveau : l’étage de la direction, avec votre sceau devant l’ascenseur, la galerie pour les trois portraits, le foyer et le secrétariat."
+    },
+    {
+     "code": "b18",
+     "new": true,
+     "en": "New: the press room. Its backdrop is one picture in a separate file, so you can change it at any time.",
+     "fr": "Nouveau : la salle de presse. Son fond est une seule image dans un fichier séparé, que vous pouvez changer à tout moment."
+    },
+    {
+     "code": "br3",
+     "new": true,
+     "en": "The roof terrace of building B is finished: fire pits, pergola, pool table, football table and hot tub, all in warm evening light.",
+     "fr": "Le toit-terrasse du bâtiment B est terminé : foyers, pergola, billard, baby-foot et bain à remous, dans une lumière chaude du soir."
+    },
+    {
+     "code": "a26",
+     "new": true,
+     "en": "The Chief of Staff's office is finished: lit world map, sea view, sun dial",
+     "fr": "Le bureau du chef de cabinet est terminé : carte du monde éclairée, vue sur la mer, cadran solaire"
+    },
+    {
+     "code": "b15",
+     "en": "The chair with the jacket faces the reception desk",
+     "fr": "La chaise avec la veste est tournée vers le comptoir d'accueil"
+    },
+    {
+     "code": "a18",
+     "en": "The chair with the jacket faces its desk",
+     "fr": "La chaise avec la veste est tournée vers son bureau"
+    },
+    {
+     "code": "c31",
+     "en": "The get-well cards now stand on the bedside cabinet",
+     "fr": "Les cartes de bon rétablissement sont maintenant posées sur la table de chevet"
+    }
+   ]
+  },
   {
    "at": "2027-01-02T15:05+03:00",
    "items": [
