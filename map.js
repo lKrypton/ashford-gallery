@@ -5,10 +5,10 @@ let P, D, F, L, floor, code, shots = [], shot = 0
 // every word of the page itself; room names and points come from data/
 const WORDS = {
   en: { page: 'Special Intelligence Agency: map progress', skip: 'Skip to the room', plan: 'Buildings, floors and rooms', done: 'Finished', work: 'In work now', later: 'Not finished yet', finished: 'Finished rooms', latest: 'Latest update', earlier: 'Earlier updates', new: 'New', changed: 'Updated', lang: 'Language',
-    building: 'Building', back: 'Back to the plan', photo: (i, r) => `Photo ${i} of ${r}`, photos: 'Photo', close: 'Close', prev: 'Previous photo', next: 'Next photo', soon: 'The film and the photos of this room appear here when it is done.', open: 'Open',
+    building: 'Building', back: 'Back to the plan', photo: (i, r) => `Photo ${i} of ${r}`, photos: 'Photo', close: 'Close', prev: 'Previous photo', next: 'Next photo', soon: 'The film and the photos of this room appear here when it is done.', first: 'A first version of this part already stands in the map; the final one follows, and its film and photos appear here.', open: 'Open',
     count: (n, c) => [n && `${n} new room${n > 1 ? 's' : ''}`, c && `${c} updated`].filter(Boolean).join(', ') },
   fr: { page: 'Special Intelligence Agency\u00a0: avancement de la map', skip: 'Aller à la pièce', plan: 'Bâtiments, étages et pièces', done: 'Terminé', work: 'En cours', later: 'Pas encore terminé', finished: 'Pièces terminées', latest: 'Dernière mise à jour', earlier: 'Mises à jour précédentes', new: 'Nouveau', changed: 'Mis à jour', lang: 'Langue',
-    building: 'Bâtiment', back: 'Retour au plan', photo: (i, r) => `Photo ${i}, ${r}`, photos: 'Photo', close: 'Fermer', prev: 'Photo précédente', next: 'Photo suivante', soon: 'La vidéo et les photos de cette pièce apparaîtront ici quand elle sera terminée.', open: 'Voir\u00a0:',
+    building: 'Bâtiment', back: 'Retour au plan', photo: (i, r) => `Photo ${i}, ${r}`, photos: 'Photo', close: 'Fermer', prev: 'Photo précédente', next: 'Photo suivante', soon: 'La vidéo et les photos de cette pièce apparaîtront ici quand elle sera terminée.', first: 'Une première version de cette partie est déjà en place dans la map\u00a0; la version finale suivra, avec sa vidéo et ses photos ici.', open: 'Voir\u00a0:',
     count: (n, c) => [n && `${n} nouvelle${n > 1 ? 's' : ''} pièce${n > 1 ? 's' : ''}`, c && `${c} mise${c > 1 ? 's' : ''} à jour`].filter(Boolean).join(', ') },
 }
 const t = k => WORDS[L][k], tr = s => L === 'fr' && F[s] || s, textOf = d => L === 'fr' && d.fr || d
@@ -26,27 +26,28 @@ const nameOf = c => { const d = doneOf(c); return d?.code === c ? textOf(d).titl
 const freshOf = c => { const d = doneOf(c), i = d && D.updates[0]?.items.find(q => q.code === d.code); return i ? i.new ? 'new' : 'changed' : '' }
 const tag = c => freshOf(c) ? `<i class="tag ${freshOf(c)}">${t(freshOf(c))}</i>` : ''
 const buildingOf = f => P.buildings.find(b => b.floors.includes(f))
-const placeOf = c => { const f = homeOf(c); return `${t('building')} ${f[0]}, ${tr(P.floors[f].name).toLowerCase()}` }
+const placeOf = c => { const f = homeOf(c); return f === 'OUT' ? tr(P.floors[f].name) : `${t('building')} ${f[0]}, ${tr(P.floors[f].name).toLowerCase()}` }
 
 // a name fits on one line, on two, a little smaller, or stays off the drawing
 function label(r, size) {
-  const name = nameOf(r.code), wide = s => s.length * size * .48, [w, h] = r.fit, [x, y] = r.at, put = (s, dy) => `<text x="${x}" y="${y + dy}" font-size="${size}">${esc(s)}</text>`
+  const name = r.short || nameOf(r.code), wide = s => s.length * size * .48, [w, h] = r.fit, [x, y] = r.at, put = (s, dy) => `<text x="${x}" y="${y + dy}" font-size="${size}">${esc(s)}</text>`
   if (wide(name) <= w && size <= h) return put(name, size * .35)
   const words = name.split(' '), cut = words.map((_, i) => [words.slice(0, i).join(' '), words.slice(i).join(' ')]).slice(1).sort((a, b) => Math.max(...a.map(s => s.length)) - Math.max(...b.map(s => s.length)))[0]
   return cut && Math.max(...cut.map(wide)) <= w && size * 2.3 <= h ? put(cut[0], -size * .2) + put(cut[1], size * .95) : ''
 }
-const named = (r, size) => label(r, size) || label(r, size * .85) || label(r, size * .74)
-const drawing = (f, size) => `<defs><pattern id="tread" width=".6" height=".6" patternUnits="userSpaceOnUse"><path d="M0 0V.6" stroke="#46525f" stroke-width=".16"/></pattern></defs><path class="slab" d="${P.floors[f].slab}"/><path class="doors" d="${P.floors[f].doors}"/>` +
-  roomsOf(f).map(r => `<a href="#${r.code}" tabindex="-1" data-code="${r.code}" class="${r.kind} ${stateOf(r.code)} ${freshOf(r.code) && 'fresh'} ${r.code === code ? 'on' : ''}"><title>${esc(nameOf(r.code))}</title><path class="room" d="${r.d}"/>${r.kind === 'stair' ? `<path class="mark" fill="url(#tread)" d="${r.d}"/>` : ''}${r.kind === 'stair' ? '' : named(r, size)}</a>`).join('')
-const mini = c => { const f = P.floors[homeOf(c)]; return `<svg class="mini" ${box(f.view)} aria-hidden="true"><path d="${f.slab}"/><path class="on" d="${roomOf(c).d}"/></svg>` }
+const named = (r, size) => [r, ...(r.more || []).map(m => ({ ...r, ...m }))].map(q => label(q, size) || label(q, size * .85) || label(q, size * .74)).join('')
+// plain = the buildings on the site, lines and gates = drawn on top, none of them a link
+const drawing = (f, size) => `<defs><pattern id="tread" width=".6" height=".6" patternUnits="userSpaceOnUse"><path d="M0 0V.6" stroke="#46525f" stroke-width=".16"/></pattern></defs><path class="slab" d="${P.floors[f].slab}"/><path class="doors" d="${P.floors[f].doors}"/>${(P.floors[f].plain || []).map(q => `<path class="plain" d="${q.d}"/><text x="${q.at[0]}" y="${q.at[1] + size * .6}" font-size="${size * 1.7}">${q.id}</text>`).join('')}` +
+  roomsOf(f).map(r => `<a href="#${r.code}" tabindex="-1" data-code="${r.code}" class="${r.kind} ${stateOf(r.code)} ${freshOf(r.code) && 'fresh'} ${r.code === code ? 'on' : ''}"><title>${esc(nameOf(r.code))}</title><path class="room" d="${r.d}"/>${r.kind === 'stair' ? `<path class="mark" fill="url(#tread)" d="${r.d}"/>` : ''}${r.kind === 'stair' ? '' : named(r, size)}</a>`).join('') + `<path class="lines" d="${P.floors[f].lines || ''}"/><path class="gates" d="${P.floors[f].gates || ''}"/>`
+const mini = c => { const f = P.floors[homeOf(c)]; return `<svg class="mini" ${box(f.view)} aria-hidden="true"><path d="${f.slab}"/><path class="on ${roomOf(c).kind}" d="${roomOf(c).d}"/></svg>` }
 
 function drawPlan() {
   const b = buildingOf(floor), f = P.floors[floor], svg = $('#floor')
   $('#site').setAttribute('viewBox', P.site.view.join(' ')); $('#site').style.setProperty('--r', `${P.site.view[2]}/${P.site.view[3]}`)
-  $('#site').innerHTML = P.buildings.map(q => { const s = P.site.shapes[q.id]; return `<a href="#${q.floors[0]}" tabindex="-1" class="${q === b ? 'on' : ''}"><path d="${s.d}"/><text x="${s.at[0]}" y="${s.at[1] + 4}">${q.id}</text></a>` }).join('')
-  $('#buildings').innerHTML = P.buildings.map(q => `<a href="#${q.floors[0]}" ${q === b ? 'class="on" aria-current="true"' : ''}><b>${q.id}</b>${tr(q.name)}</a>`).join('')
-  $('#floors').innerHTML = b.floors.map(q => `<a href="#${q}" ${q === floor ? 'class="on" aria-current="true"' : ''}>${tr(P.floors[q].name)}</a>`).join('')
-  svg.setAttribute('viewBox', f.view.join(' ')); svg.style.aspectRatio = f.view[2] / f.view[3]; svg.innerHTML = drawing(floor, 12 * f.view[2] / svg.clientWidth)
+  $('#site').innerHTML = `<a href="#OUT" tabindex="-1" class="land ${floor === 'OUT' ? 'on' : ''}"><path d="${P.site.land}"/><path class="fence" d="${P.site.fence}"/><path class="gates" d="${P.site.gates}"/></a>` + P.buildings.filter(q => P.site.shapes[q.id]).map(q => { const s = P.site.shapes[q.id]; return `<a href="#${q.floors[0]}" tabindex="-1" class="${q === b ? 'on' : ''}"><path d="${s.d}"/><text x="${s.at[0]}" y="${s.at[1] + 5.5}">${q.id}</text></a>` }).join('')
+  $('#buildings').innerHTML = P.buildings.map(q => `<a href="#${q.floors[0]}" ${q === b ? 'class="on" aria-current="true"' : ''}><b>${P.site.shapes[q.id] ? q.id : `<svg viewBox="${P.site.view.join(' ')}" aria-hidden="true"><path d="${P.site.land}"/></svg>`}</b>${tr(q.name)}</a>`).join('')
+  $('#floors').hidden = b.floors.length < 2; $('#floors').innerHTML = b.floors.map(q => `<a href="#${q}" ${q === floor ? 'class="on" aria-current="true"' : ''}>${tr(P.floors[q].name)}</a>`).join('')
+  svg.setAttribute('viewBox', f.view.join(' ')); svg.style.aspectRatio = f.view[2] / f.view[3]; svg.style.maxWidth = f.view[3] > f.view[2] ? `${760 * f.view[2] / f.view[3]}px` : ''; svg.innerHTML = drawing(floor, 12 * f.view[2] / svg.clientWidth)
   $('#rooms').innerHTML = roomsOf(floor).filter(r => !r.home).map(r => `<li><a href="#${r.code}" data-code="${r.code}" class="${stateOf(r.code)} ${r.code === code ? 'on' : ''}" ${r.code === code ? 'aria-current="true"' : ''}>${esc(nameOf(r.code))}${tag(r.code)}</a></li>`).join('')
 }
 // the room and its neighbours, large, until its film exists
@@ -60,7 +61,7 @@ function drawRoom(play) {
   $('#stage').innerHTML = d ? `${top}<video controls playsinline muted loop preload="none" poster="${d.poster}?v=${d.v}" src="${d.film}?v=${d.v}"></video>
     <div class="stills">${shots.map((s, i) => `<button data-shot="${i}" aria-label="${esc(t('photo')(i + 1, nameOf(code)))}"><img src="${s.replace('.webp', '-s.webp')}?v=${d.v}" alt="" width="480" height="270"></button>`).join('')}</div>
     <ul class="points">${textOf(d).points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`
-    : `${top}${closeUp(code)}<p class="wait">${t(stateOf(code) === 'work' ? 'work' : 'later')}. ${t('soon')}</p>${newest ? `<a class="go" href="#${newest.code}">${t('open')} ${esc(nameOf(newest.code))}</a>` : ''}`
+    : `${top}${closeUp(code)}<p class="wait">${t(stateOf(code) === 'work' ? 'work' : 'later')}. ${t(roomOf(code).first ? 'first' : 'soon')}</p>${newest ? `<a class="go" href="#${newest.code}">${t('open')} ${esc(nameOf(newest.code))}</a>` : ''}`
   if (d && play) $('#stage video').play().catch(() => {})
 }
 const place = () => L === 'fr' ? 'fr-FR' : 'en-GB'
